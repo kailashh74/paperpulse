@@ -13,7 +13,7 @@ ARXIV_CATEGORIES = [
     "stat.ML",
 ]
 
-ARXIV_API = "http://export.arxiv.org/api/query"
+ARXIV_API = "https://export.arxiv.org/api/query"
 NS = "{http://www.w3.org/2005/Atom}"
 
 
@@ -59,6 +59,7 @@ def fetch_arxiv_category(category: str, days_back: int = 7, max_results: int = 2
     start = 0
     batch_size = 100
 
+    retries = 0
     while len(all_papers) < max_results:
         params = {
             "search_query": f"cat:{category} AND submittedDate:[{cutoff}0000 TO {today}2359]",
@@ -74,17 +75,21 @@ def fetch_arxiv_category(category: str, days_back: int = 7, max_results: int = 2
             )
             if response.status_code == 429:
                 print(f"  [{category}] Rate limited, waiting 60s...")
+                retries += 1
+                if retries >= 3:
+                    break
                 time.sleep(60)
                 continue
             if response.status_code != 200:
                 print(f"  [{category}] HTTP {response.status_code}")
                 break
+            retries = 0
             batch = _parse_arxiv_response(response.text)
             if not batch:
                 break
             all_papers.extend(batch)
             print(f"  [{category}] {len(all_papers)} papers so far...")
-            start += len(batch)
+            start += len(ET.fromstring(response.text).findall(f"{NS}entry"))
             time.sleep(10)
         except Exception as e:
             print(f"  [{category}] Error: {e}")
@@ -122,11 +127,11 @@ def fetch_semantic_scholar(query: str, max_results: int = 25) -> list:
             return []
         docs = []
         for paper in response.json().get("data", []):
-            title = paper.get("title", "").strip()
-            abstract = paper.get("abstract", "").strip()
+            title = (paper.get("title") or "").strip()
+            abstract = (paper.get("abstract") or "").strip()
             if not title or not abstract:
                 continue
-            arxiv_id = paper.get("externalIds", {}).get("ArXiv", "")
+            arxiv_id = (paper.get("externalIds") or {}).get("ArXiv", "")
             docs.append({
                 "text": f"{title}. {abstract}",
                 "title": title,
@@ -135,9 +140,9 @@ def fetch_semantic_scholar(query: str, max_results: int = 25) -> list:
                 "page": "N/A",
                 "url": f"https://arxiv.org/abs/{arxiv_id}" if arxiv_id else paper.get("url", ""),
                 "arxiv_id": arxiv_id,
-                "timestamp": paper.get("publicationDate", "")[:10],
+                "timestamp": (paper.get("publicationDate") or "")[:10],
                 "type": "research",
-                "citations": paper.get("citationCount", 0),
+                "citations": (paper.get("citationCount") or 0),
                 "fields": []
             })
         return docs

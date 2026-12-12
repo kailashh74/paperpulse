@@ -4,3 +4,11 @@ faiss.index
 metadata.json
 seen_hashes.json
 arxiv_papers_raw.json
+generation_*.index
+generation_*.json
+active_index.json
+active_index.tmp
+index.lock
+.last_refresh
+benchmark.log
+eval_results.json

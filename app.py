@@ -1,13 +1,16 @@
+from recent import recent_request, recent_results
 import streamlit as st
 from retriever import Retriever
 from groq import Groq
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timedelta
 from dotenv import load_dotenv
 import os, json, threading, time
 import numpy as np
 
-load_dotenv()
+load_dotenv(Path(__file__).with_name(".env"))
+
+from html import escape
 
 st.set_page_config(page_title="PaperPulse", page_icon="◆", layout="wide", initial_sidebar_state="collapsed")
 
@@ -117,14 +120,19 @@ def _run_scheduler():
         try:
             from live_ingest import run_update
             run_update()
-            retriever.reload()
         except Exception as e:
             print(f"[Scheduler] Error: {e}")
-    sch.every().week.do(_job)
+    from live_ingest import LAST_REFRESH
+    from storage import paths
+    stamp = LAST_REFRESH if LAST_REFRESH.exists() else paths()[1]
+    if not stamp.exists() or time.time() - stamp.stat().st_mtime >= 86400:
+        _job()
+    sch.every().day.do(_job)
     while True:
         sch.run_pending()
         time.sleep(3600)
 
+@st.cache_resource
 def start_scheduler():
     global _scheduler_running
     with _scheduler_lock:
@@ -135,29 +143,31 @@ def start_scheduler():
 start_scheduler()
 
 # ── Core ──────────────────────────────────────────────────────
-client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+def chat_completion(**kwargs):
+    try:
+        return Groq().chat.completions.create(**kwargs)
+    except Exception as exc:
+        st.error(f"Generation service unavailable: {type(exc).__name__}. Check your API key and model settings.")
+        st.stop()
 
 @st.cache_resource
-def load_retriever():
-    return Retriever()
+def load_retriever(index_path, metadata_path):
+    return Retriever(index_path=index_path, meta_path=metadata_path)
 
-retriever = load_retriever()
+from storage import paths
+active_paths = paths()
+retriever = load_retriever(*map(str, active_paths))
 
 # FIX: added pending_query — used by the Pulse tab handoff below
 for key, val in [("messages",[]),("active_tab","ask"),("answer_mode","technical"),
-                  ("reading_list",[]),("last_update",datetime.now()),
+                  ("reading_list",[]),("last_update",None),
                   ("digest_html",""),("digest_count",0),("pending_query",None)]:
     if key not in st.session_state:
         st.session_state[key] = val
 
 # ── Metadata ──────────────────────────────────────────────────
 BASE = Path(os.path.dirname(os.path.abspath(__file__)))
-meta = []
-meta_path = BASE / "metadata.json"
-if meta_path.exists():
-    with open(meta_path, encoding="utf-8") as f:
-        meta = json.load(f)
-
+meta = retriever.metadata
 research = [m for m in meta if m.get("type") == "research"]
 paper_count = len(research)
 total_chunks = len(meta)
@@ -201,6 +211,10 @@ with left:
             st.session_state.active_tab = "pulse"
             st.rerun()
 
+    if st.button("Compare papers", type="primary" if tab=="compare" else "secondary"):
+        st.session_state.active_tab = "compare"
+        st.rerun()
+
     st.markdown('<div class="pp-section">Index</div>', unsafe_allow_html=True)
     c1, c2 = st.columns(2)
     with c1: st.metric("Papers", f"{paper_count:,}")
@@ -210,7 +224,7 @@ with left:
     st.markdown(f"""
     <div style="margin-top:12px">
       <div class="pp-stat"><span class="pp-stat-label">Latest paper</span><span class="pp-stat-value">{latest_fmt}</span></div>
-      <div class="pp-stat"><span class="pp-stat-label">Last fetched</span><span class="pp-stat-value">{last_upd.strftime('%b %d %H:%M')}</span></div>
+      <div class="pp-stat"><span class="pp-stat-label">Last fetch attempt</span><span class="pp-stat-value">{last_upd.strftime('%b %d %H:%M') if last_upd else 'Unknown'}</span></div>
       <div class="pp-stat"><span class="pp-stat-label">Schedule</span><span class="pp-stat-value" style="color:#22c55e">weekly ●</span></div>
       <div class="pp-stat"><span class="pp-stat-label">Source</span><span class="pp-stat-value">arXiv</span></div>
     </div>
@@ -225,18 +239,14 @@ with left:
     if st.button("⟳  Fetch latest"):
         status = st.empty()
         status.info("Fetching...")
-        def _fetch():
-            try:
-                from live_ingest import run_update
-                run_update()
-                retriever.reload()
-            except Exception as e:
-                print(f"[Fetch] Error: {e}")
-        t = threading.Thread(target=_fetch, daemon=True)
-        t.start(); t.join(timeout=3)
-        st.session_state.last_update = datetime.now()
-        st.cache_resource.clear()
-        status.success("Fetch started.")
+        try:
+            from live_ingest import run_update
+            run_update()
+        except Exception as exc:
+            status.error(f"Refresh failed: {exc}")
+        else:
+            st.session_state.last_update = datetime.now()
+            st.rerun()
 
     if st.button("✕  Clear chat"):
         st.session_state.messages = []
@@ -271,10 +281,21 @@ with right:
                 st.rerun()
 
         if gen:
-            if not research:
-                st.warning("No papers indexed.")
+            cutoff = (datetime.now() - timedelta(days=7)).date().isoformat()
+            weekly = [r for r in research if r.get("timestamp","")[:10] >= cutoff]
+            if not weekly:
+                st.warning("No papers from the last seven days. Fetch latest to refresh.")
             else:
-                recent = sorted(research, key=lambda x: x.get("timestamp",""), reverse=True)[:40]
+                recent = sorted(weekly, key=lambda x: x.get("timestamp",""), reverse=True)[:40]
+                selected = []
+                remaining = 3500
+                for item in chunks:
+                    allowance = min(remaining, max(200, 3200 // len(chunks)))
+                    if allowance <= 0:
+                        break
+                    selected.append(dict(item, text=item["text"][:allowance]))
+                    remaining -= allowance
+                chunks = selected
                 context = "\n\n".join([
                     f"[{r.get('timestamp','')[:10]}] [Fields: {', '.join(r.get('fields',[])[:2])}] "
                     f"[Authors: {r.get('authors','')}]\n"
@@ -303,8 +324,8 @@ Papers:
 Generate 6 digests:"""
 
                 with st.spinner("Generating digest..."):
-                    resp = client.chat.completions.create(
-                        model="llama-3.3-70b-versatile",
+                    resp = chat_completion(
+                        model=os.getenv("PAPERPULSE_MODEL", "openai/gpt-oss-120b"),
                         messages=[{"role":"user","content":prompt}],
                         max_tokens=2500,
                     )
@@ -391,9 +412,9 @@ Generate 6 digests:"""
                     if raw_sem is not None and raw_sem < 0.3:
                         conf = min(conf, 0.3)
 
-                    if conf >= 0.6:    bar_color="#22c55e"; conf_label="High confidence"
-                    elif conf >= 0.35: bar_color="#eab308"; conf_label="Medium confidence"
-                    else:              bar_color="#ef4444"; conf_label="Low confidence"
+                    if conf >= 0.6:    bar_color="#22c55e"; conf_label="Strong retrieval match"
+                    elif conf >= 0.35: bar_color="#eab308"; conf_label="Moderate retrieval match"
+                    else:              bar_color="#ef4444"; conf_label="Weak retrieval match"
 
                     tier_label = {"index":"hybrid index","scholar":"live search","none":"no match"}.get(tier,tier)
                     st.markdown(f"""
@@ -415,7 +436,9 @@ Generate 6 digests:"""
                                 except: date_str = ts or "—"
                                 if url:
                                     relevance = max(score, sem) * 100
-                                    st.markdown(f'<a class="src-tag" href="{url}" target="_blank">↗ arXiv · {date_str} · {authors[:25]} · {relevance:.0f}% match</a>', unsafe_allow_html=True)
+                                    st.link_button(c.get("title") or "Open paper", url)
+                                st.caption(f"{c.get('source', 'Paper')} · {date_str} · similarity {sem:.2f}")
+                                st.text(c.get("text", ""))
 
                     if msg.get("sources"):
                         srcs = [s for s in msg["sources"] if s.get("url")]
@@ -457,10 +480,11 @@ Generate 6 digests:"""
                 q_lower = query.lower().strip()
                 is_followup = (
                     len(q_lower.split()) <= 8
-                    and any(p in q_lower for p in FOLLOWUP_PHRASES)
+                    and q_lower.rstrip(".!?") in FOLLOWUP_PHRASES
                     and len(st.session_state.messages) >= 2
                 )
 
+                recency = recent_request(query)
                 prev_chunks = None
                 if is_followup:
                     for m in reversed(st.session_state.messages[:-1]):
@@ -472,9 +496,9 @@ Generate 6 digests:"""
                     chunks = prev_chunks
                     top_score = chunks[0]["score"] if chunks else 0.0
                     raw_sem_score = chunks[0].get("sem_score", 0.0) if chunks else 0.0
-                    tier_used = "index"
+                    tier_used = m.get("tier", "index")
                 else:
-                    chunks = retriever.retrieve(query, top_k=top_k)
+                    chunks = recent_results(retriever, recency, top_k) if recency else retriever.retrieve(query, top_k=top_k)
                     top_score = chunks[0]["score"] if chunks else 0.0
                     raw_sem_score = chunks[0].get("sem_score", 0.0) if chunks else 0.0
                     tier_used = "index"
@@ -482,28 +506,29 @@ Generate 6 digests:"""
                 # FIX: Tier 2 fallback only runs for fresh retrieval, never
                 # for a reused follow-up — otherwise live search would
                 # override the previous answer's sources we just restored.
-                if not (is_followup and prev_chunks):
+                if not recency and not (is_followup and prev_chunks):
                     print(f"[Tier check] top_score={top_score:.3f} raw_sem={raw_sem_score:.3f}")
-                    if top_score < 0.40 or raw_sem_score < 0.35:
+                    if (top_score < 0.40 or raw_sem_score < 0.35) and not (chunks and chunks[0].get("title_match")):
                         print(f"[Tier2] Triggering Semantic Scholar fallback for: {query}")
                         try:
                             from fetchers import fetch_semantic_scholar
                             live = fetch_semantic_scholar(query, max_results=top_k)
                             if live:
-                                max_cit = max(d.get("citations",0) for d in live) or 1
-                                for d in live:
-                                    d["score"] = 0.35 + 0.15 * (d.get("citations",0) / max_cit)
-                                    d["sem_score"] = d["score"]
-                                live.sort(key=lambda x: x["score"], reverse=True)
-                                chunks = live[:top_k]
-                                top_score = chunks[0]["score"]
+                                vectors = retriever.model.encode([query] + [doc["text"] for doc in live], normalize_embeddings=True)
+                                for doc, vector in zip(live, vectors[1:]):
+                                    similarity = float(np.dot(vectors[0], vector))
+                                    doc["score"] = doc["sem_score"] = similarity
+                                chunks = sorted((doc for doc in live if doc["score"] >= 0.35), key=lambda doc: doc["score"], reverse=True)[:top_k]
+                                top_score = chunks[0]["score"] if chunks else 0.0
                                 raw_sem_score = top_score
                                 tier_used = "scholar"
                                 print(f"[Tier2] Got {len(live)} live results, top tier=scholar")
                             else:
-                                print("[Tier2] Semantic Scholar returned 0 results, staying on index tier")
+                                chunks = []
+                                top_score = raw_sem_score = 0.0
                         except Exception as e:
-                            print(f"[Tier2] Exception: {e}")
+                            chunks = []
+                            top_score = raw_sem_score = 0.0
 
                 if not chunks:
                     tier_used = "none"
@@ -512,10 +537,19 @@ Generate 6 digests:"""
                 if raw_sem_score < 0.3:
                     display_conf = min(display_conf, 0.3)
 
+                selected = []
+                remaining = 3500
+                for item in chunks:
+                    allowance = min(remaining, max(200, 3200 // len(chunks)))
+                    if allowance <= 0:
+                        break
+                    selected.append(dict(item, text=item["text"][:allowance]))
+                    remaining -= allowance
+                chunks = selected
                 context = "\n\n".join([
                     f"[{c.get('source','')} | {c.get('timestamp','')[:10]} | {c.get('authors','')}]\n{c['text']}"
                     for c in chunks
-                ])[:3500]
+                ])
 
                 mode_inst = (
                     "Use simple analogies. No jargon without explanation. Be conversational."
@@ -528,7 +562,7 @@ Generate 6 digests:"""
                     "none":   "No papers were found. Tell the user clearly. Do NOT hallucinate citations."
                 }[tier_used]
 
-                history = [{"role":m["role"],"content":m["content"]} for m in st.session_state.messages[-4:] if m["role"] in ["user","assistant"]]
+                history = [{"role":m["role"],"content":m["content"]} for m in st.session_state.messages[:-1][-4:] if m["role"] in ["user","assistant"]]
                 history.append({"role":"user","content":f"""You are PaperPulse — an expert AI research assistant.
 
 If the question is about product recommendations, hardware purchasing advice (laptops, GPUs, phones, etc), or general consumer tech rather than AI/ML research, respond only with: "I'm built to answer AI/ML research questions, not {{topic}}. Try asking me about a specific paper, method, or research area instead." Do not use the retrieved context to answer such questions.
@@ -544,22 +578,33 @@ Answer:"""})
 
                 placeholder = st.empty()
                 full_response = ""
-                stream = client.chat.completions.create(
-                    model="llama-3.3-70b-versatile",
-                    messages=history,
-                    max_tokens=1024,
-                    stream=True,
-                )
-                for chunk_data in stream:
-                    delta = chunk_data.choices[0].delta.content or ""
-                    full_response += delta
-                    placeholder.markdown(full_response + "▌")
+                if recency and not (is_followup and prev_chunks):
+                    topic, start, end = recency
+                    lines = [f"Indexed papers for {topic or 'all topics'} ({start} to {end})"]
+                    for doc in chunks:
+                        lines.append(f"- {doc['timestamp'][:10]} · [{doc['title']}]({doc['url']})")
+                    if not chunks:
+                        lines.append(f"No matching paper in that window. Latest indexed publication: {latest_ts[:10] or 'unknown'}. Use Fetch latest to refresh.")
+                    full_response = "\n\n".join(lines)
+                elif tier_used == "none":
+                    full_response = "I couldn't find enough supporting evidence for this question."
+                else:
+                    stream = chat_completion(
+                        model=os.getenv("PAPERPULSE_MODEL", "openai/gpt-oss-120b"),
+                        messages=history,
+                        max_tokens=1024,
+                        stream=True,
+                    )
+                    for chunk_data in stream:
+                        delta = chunk_data.choices[0].delta.content or ""
+                        full_response += delta
+                        placeholder.markdown(full_response + "▌")
                 placeholder.markdown(full_response)
 
                 conf = float(display_conf)
-                if conf >= 0.6:    bar_color="#22c55e"; conf_label="High confidence"
-                elif conf >= 0.35: bar_color="#eab308"; conf_label="Medium confidence"
-                else:              bar_color="#ef4444"; conf_label="Low confidence"
+                if conf >= 0.6:    bar_color="#22c55e"; conf_label="Strong retrieval match"
+                elif conf >= 0.35: bar_color="#eab308"; conf_label="Moderate retrieval match"
+                else:              bar_color="#ef4444"; conf_label="Weak retrieval match"
                 tier_label = {"index":"hybrid index","scholar":"live search","none":"no match"}.get(tier_used,tier_used)
 
                 st.markdown(f"""
@@ -581,7 +626,9 @@ Answer:"""})
                             except: date_str = ts or "—"
                             if url:
                                 relevance = max(score, sem) * 100
-                                st.markdown(f'<a class="src-tag" href="{url}" target="_blank">↗ arXiv · {date_str} · {authors[:25]} · {relevance:.0f}% match</a>', unsafe_allow_html=True)
+                                st.link_button(c.get("title") or "Open paper", url)
+                            st.caption(f"{c.get('source', 'Paper')} · {date_str} · similarity {sem:.2f}")
+                            st.text(c.get("text", ""))
 
             st.session_state.messages.append({
                 "role":"assistant","content":full_response,
@@ -597,6 +644,28 @@ Answer:"""})
     # ════════════════════════════════════════
     # PULSE
     # ════════════════════════════════════════
+    elif tab == "compare":
+        from search_text import evidence
+        st.header("Compare papers")
+        selected = st.multiselect("Search titles and choose up to five papers", range(len(research)),
+                                  format_func=lambda i: research[i]["title"], max_selections=5)
+        if len(selected) >= 2:
+            rows = []
+            for i in selected:
+                doc = research[i]
+                rows.append({
+                    "Paper": doc["title"],
+                    "Published": doc.get("timestamp", "")[:10],
+                    "Method passage": evidence(doc, r"\b(propose|introduce|present|develop|train)\w*\b"),
+                    "Evaluation passage": evidence(doc, r"\b(benchmark|dataset|accuracy|evaluat|outperform|experiment)\w*\b"),
+                    "Source": doc.get("url", ""),
+                })
+            st.dataframe(rows, hide_index=True, column_config={"Source": st.column_config.LinkColumn()})
+            import pandas as pd
+            st.download_button("Download comparison", pd.DataFrame(rows).to_csv(index=False), "comparison.csv", "text/csv")
+        else:
+            st.caption("Select at least two papers to compare passages from their abstracts.")
+
     elif tab == "pulse":
         st.markdown("""
         <div class="fade-1">

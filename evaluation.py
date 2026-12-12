@@ -2,7 +2,7 @@
 PaperPulse — Retrieval Evaluation Suite
 ========================================
 Metrics computed:
-  - Recall@K        (K = 1, 5, 10)
+  - Hit@K        (K = 1, 5, 10)
   - Precision@K     (K = 1, 5, 10)
   - MRR             (Mean Reciprocal Rank)
   - NDCG@K          (K = 5, 10)
@@ -26,7 +26,8 @@ import time
 import argparse
 import os
 from pathlib import Path
-from sentence_transformers import SentenceTransformer
+from encoder import load_encoder
+from search_text import tokens, semantic_query
 from rank_bm25 import BM25Okapi
 
 # ── Ground truth benchmark ────────────────────────────────────
@@ -124,7 +125,7 @@ def is_relevant(result: dict, keywords: list) -> bool:
     return any(kw.lower() in text for kw in keywords)
 
 
-def recall_at_k(retrieved: list, keywords: list, k: int) -> float:
+def hit_at_k(retrieved: list, keywords: list, k: int) -> float:
     """Fraction of top-k results that are relevant. Binary: 1 if any relevant, 0 otherwise."""
     top = retrieved[:k]
     return 1.0 if any(is_relevant(r, keywords) for r in top) else 0.0
@@ -161,7 +162,7 @@ def ndcg_at_k(retrieved: list, keywords: list, k: int) -> float:
 def run_semantic(model, index, metadata, query: str, k: int):
     """Pure semantic retrieval."""
     start = time.time()
-    vec = model.encode([query], normalize_embeddings=True)
+    vec = model.encode([semantic_query(query)], normalize_embeddings=True)
     scores, indices = index.search(np.array(vec, dtype="float32"), k)
     latency = (time.time() - start) * 1000
     results = []
@@ -174,64 +175,25 @@ def run_semantic(model, index, metadata, query: str, k: int):
     return results, latency
 
 
-def run_hybrid(model, index, bm25, metadata, query: str, k: int):
-    """Hybrid BM25 + semantic with RRF fusion."""
-    fetch_k = k * 4
-    start = time.time()
-
-    vec = model.encode([query], normalize_embeddings=True)
-    sem_scores, sem_indices = index.search(np.array(vec, dtype="float32"), fetch_k)
-    sem_idx_list = [int(i) for i in sem_indices[0] if i != -1]
-    sem_score_map = {int(i): float(s) for s, i in zip(sem_scores[0], sem_indices[0]) if i != -1}
-
-    bm25_raw = bm25.get_scores(query.lower().split())
-    bm25_top = np.argsort(bm25_raw)[::-1][:fetch_k].tolist()
-
-    rrf = {}
-    for rank, idx in enumerate(sem_idx_list):
-        rrf[idx] = rrf.get(idx, 0) + 1 / (60 + rank + 1)
-    for rank, idx in enumerate(bm25_top):
-        rrf[idx] = rrf.get(idx, 0) + 1 / (60 + rank + 1)
-
-    # Normalize RRF
-    rrf_vals = list(rrf.values())
-    lo, hi = min(rrf_vals), max(rrf_vals)
-    norm = {idx: (s - lo) / (hi - lo) if hi > lo else 1.0 for idx, s in rrf.items()}
-
-    sorted_rrf = sorted(norm.items(), key=lambda x: x[1], reverse=True)
-    latency = (time.time() - start) * 1000
-
-    results = []
-    seen = set()
-    for idx, rrf_score in sorted_rrf:
-        if idx >= len(metadata):
-            continue
-        url = metadata[idx].get("url","")
-        if url and url in seen:
-            continue
-        if url:
-            seen.add(url)
-        r = metadata[idx].copy()
-        r["score"] = rrf_score
-        r["sem_score"] = sem_score_map.get(idx, 0.0)
-        results.append(r)
-        if len(results) == k:
-            break
-
-    return results, latency
-
+def run_hybrid(model, index, bm25, metadata, query, k):
+    from retriever import Retriever
+    r = Retriever.__new__(Retriever)
+    r.model, r.index, r.bm25, r.metadata = model, index, bm25, metadata
+    start = time.perf_counter()
+    results = r.retrieve(query, k)
+    return results, (time.perf_counter()-start)*1000
 
 def evaluate(k_values=(1, 5, 10), save=True):
     BASE = Path(os.path.dirname(os.path.abspath(__file__)))
-    index_path = BASE / "faiss.index"
-    meta_path  = BASE / "metadata.json"
+    from storage import paths
+    index_path, meta_path = paths()
 
     if not index_path.exists():
         print("No faiss.index found. Run live_ingest.py first.")
         return
 
     print("Loading index and model...")
-    model    = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
+    model    = load_encoder()
     index    = faiss.read_index(str(index_path))
     with open(meta_path, encoding="utf-8") as f:
         metadata = json.load(f)
@@ -240,7 +202,7 @@ def evaluate(k_values=(1, 5, 10), save=True):
     print(f"Index: {index.ntotal} total | {len(research)} arXiv papers")
 
     print("Building BM25...")
-    bm25 = BM25Okapi([doc["text"].lower().split() for doc in metadata])
+    bm25 = BM25Okapi([tokens(doc["text"]) for doc in metadata])
 
     max_k = max(k_values)
 
@@ -266,10 +228,10 @@ def evaluate(k_values=(1, 5, 10), save=True):
         hyb_mrr.append(h_mrr)
 
         for k in k_values:
-            sem_metrics[k]["recall"].append(recall_at_k(sem_results, keywords, k))
+            sem_metrics[k]["recall"].append(hit_at_k(sem_results, keywords, k))
             sem_metrics[k]["precision"].append(precision_at_k(sem_results, keywords, k))
             sem_metrics[k]["ndcg"].append(ndcg_at_k(sem_results, keywords, k))
-            hyb_metrics[k]["recall"].append(recall_at_k(hyb_results, keywords, k))
+            hyb_metrics[k]["recall"].append(hit_at_k(hyb_results, keywords, k))
             hyb_metrics[k]["precision"].append(precision_at_k(hyb_results, keywords, k))
             hyb_metrics[k]["ndcg"].append(ndcg_at_k(hyb_results, keywords, k))
 
@@ -291,7 +253,7 @@ def evaluate(k_values=(1, 5, 10), save=True):
     row("MRR", np.mean(sem_mrr), np.mean(hyb_mrr))
 
     for k in k_values:
-        row(f"Recall@{k}",
+        row(f"Hit@{k}",
             np.mean(sem_metrics[k]["recall"]),
             np.mean(hyb_metrics[k]["recall"]))
 
@@ -338,14 +300,14 @@ def evaluate(k_values=(1, 5, 10), save=True):
         "k_values": list(k_values),
         "semantic": {
             "mrr": round(float(np.mean(sem_mrr)), 4),
-            **{f"recall_at_{k}": round(float(np.mean(sem_metrics[k]["recall"])), 4) for k in k_values},
+            **{f"hit_at_{k}": round(float(np.mean(sem_metrics[k]["recall"])), 4) for k in k_values},
             **{f"precision_at_{k}": round(float(np.mean(sem_metrics[k]["precision"])), 4) for k in k_values},
             **{f"ndcg_at_{k}": round(float(np.mean(sem_metrics[k]["ndcg"])), 4) for k in k_values if k >= 5},
             "avg_latency_ms": round(float(np.mean(sem_latencies)), 2),
         },
         "hybrid": {
             "mrr": round(float(np.mean(hyb_mrr)), 4),
-            **{f"recall_at_{k}": round(float(np.mean(hyb_metrics[k]["recall"])), 4) for k in k_values},
+            **{f"hit_at_{k}": round(float(np.mean(hyb_metrics[k]["recall"])), 4) for k in k_values},
             **{f"precision_at_{k}": round(float(np.mean(hyb_metrics[k]["precision"])), 4) for k in k_values},
             **{f"ndcg_at_{k}": round(float(np.mean(hyb_metrics[k]["ndcg"])), 4) for k in k_values if k >= 5},
             "avg_latency_ms": round(float(np.mean(hyb_latencies)), 2),
