@@ -1,0 +1,122 @@
+[
+  {
+    "query": "How can a humanoid learn to move and manipulate objects by watching people?",
+    "target": "2606.18772"
+  },
+  {
+    "query": "Is there a collection of videos for reasoning jointly over sound and images using chains of evidence?",
+    "target": "2606.14702"
+  },
+  {
+    "query": "Online predictive coverage guarantees for subgroups without tuning parameters",
+    "target": "2606.00419"
+  },
+  {
+    "query": "How can a caption generator stay aligned while learning continuously?",
+    "target": "2606.12633"
+  },
+  {
+    "query": "Where can I find annotated footage for segmenting discarded metal?",
+    "target": "2605.26682"
+  },
+  {
+    "query": "Which work uses two diffusion networks to draft tokens faster?",
+    "target": "2606.04446"
+  },
+  {
+    "query": "Can a robot learn two-handed tasks from a single manipulator?",
+    "target": "2605.29298"
+  },
+  {
+    "query": "How can missing cone beam scan data be reconstructed without losing texture?",
+    "target": "2606.06039"
+  },
+  {
+    "query": "Why does evolving programs with language models stop producing diverse solutions?",
+    "target": "2606.05408"
+  },
+  {
+    "query": "Adversarial regularization of continuous latent actions in world models",
+    "target": "2606.04130"
+  },
+  {
+    "query": "How does carrying different weights affect a humanoid performing tasks while walking?",
+    "target": "2606.03297"
+  },
+  {
+    "query": "Which graph network uses Koopman dynamics to increase spatial and temporal resolution?",
+    "target": "2606.19303"
+  },
+  {
+    "query": "Do modern associative memory networks support sequential learning for diffusion?",
+    "target": "2605.27975"
+  },
+  {
+    "query": "Can a running companion robot adjust its pace based on the athlete's pulse?",
+    "target": "2612.14487"
+  },
+  {
+    "query": "Which pruning technique alternates shrinking and releasing a network?",
+    "target": "2606.14346"
+  },
+  {
+    "query": "How can distributed inspection models adaptively group their clients?",
+    "target": "2606.03084"
+  },
+  {
+    "query": "Can autonomous coding agents build a molecular simulation engine for graphics processors?",
+    "target": "2612.15283"
+  },
+  {
+    "query": "How should we score a vocabulary discovered from unlabeled input?",
+    "target": "2606.06183"
+  },
+  {
+    "query": "When do anomaly detectors ignore the text instruction?",
+    "target": "2606.01992"
+  },
+  {
+    "query": "How can brain signals and augmented reality control a robotic arm?",
+    "target": "2606.16413"
+  },
+  {
+    "query": "How does self guidance change reasoning trajectories during reinforcement learning?",
+    "target": "2612.14890"
+  },
+  {
+    "query": "Using language models to retrieve ads while reducing unpredictable recommendations",
+    "target": "2605.21969"
+  },
+  {
+    "query": "Can transformer layers be repeated at inference without retraining?",
+    "target": "2605.23872"
+  },
+  {
+    "query": "How can partially observable Markov decision processes validate agent forecasts?",
+    "target": "2606.17383"
+  },
+  {
+    "query": "How do we recover complicated light sources using ray paths?",
+    "target": "2606.04319"
+  },
+  {
+    "query": "Can a recommender build user profiles without supervision?",
+    "target": "2606.05336"
+  },
+  {
+    "query": "Will an AI evaluator change its verdict if the response language changes?",
+    "target": "2606.14278"
+  },
+  {
+    "query": "How can I rank models for a custom application with no annotated answers?",
+    "target": "2606.03650"
+  },
+  {
+    "query": "Can an LM independently infer the concept of zero?",
+    "target": "2606.17289"
+  },
+  {
+    "query": "Can a robot use where a person looks to identify the intended object?",
+    "target": "2612.14553"
+  }
+]

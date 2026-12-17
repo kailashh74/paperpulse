@@ -1,0 +1,35 @@
+name: Research workspace checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      OMP_NUM_THREADS: "2"
+      PAPERPULSE_AUTO_REFRESH: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.14.0
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest -v test_pipeline test_workspace
+      - run: python test_recent.py
+      - run: python baseline.py --build "$RUNNER_TEMP/paperpulse-sample"
+      - run: PAPERPULSE_DATA_DIR="$RUNNER_TEMP/paperpulse-sample" python test_app.py
+      - run: node --check web/workspace.js
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t paperpulse:ci .
+      - name: Check API startup in the container
+        run: |
+          docker run --detach --name paperpulse-ci -p 127.0.0.1:8765:8000 paperpulse:ci
+          curl --fail --retry 20 --retry-connrefused --retry-delay 3 http://127.0.0.1:8765/api/health
+          curl --fail http://127.0.0.1:8765/openapi.json --output /dev/null
+      - if: failure()
+        run: docker logs paperpulse-ci

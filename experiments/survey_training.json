@@ -1,0 +1,15 @@
+{
+  "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "seed": 174,
+  "train": 274,
+  "validation": 56,
+  "base_loss": 0.45151324357305256,
+  "epoch_losses": [
+    0.2618135703461511,
+    0.18243479941572463,
+    0.15442244495664323
+  ],
+  "selected_epoch": 3,
+  "trainable_parameters": 3147264,
+  "weights_sha256": "863a58ec55213ac75e147b959f5de635205706b12f0a738efd1ba62d1bfa3f1e"
+}

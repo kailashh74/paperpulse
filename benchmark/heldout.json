@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Which study estimates how the amount of noise varies using kernel statistics?",
+    "target": "2605.27526"
+  },
+  {
+    "query": "SAM road segmentation",
+    "target": "2605.28136"
+  },
+  {
+    "query": "How does adopting a persona affect which academics a language model recommends?",
+    "target": "2605.28187"
+  },
+  {
+    "query": "UniNote",
+    "target": "2605.29287"
+  },
+  {
+    "query": "Can explanations reveal subsets of examples where a classifier systematically fails?",
+    "target": "2605.29836"
+  },
+  {
+    "query": "How can I model the same three-dimensional environment as it changes over time?",
+    "target": "2605.29879"
+  },
+  {
+    "query": "When should measurements be taken to learn a trajectory of distributions?",
+    "target": "2605.30625"
+  },
+  {
+    "query": "DynaTree: Dynamic Agentic Retrieval Tree for Time-Sensitive News Retrieval",
+    "target": "2605.31377"
+  },
+  {
+    "query": "How can we read lines from a page in the right sequence?",
+    "target": "2606.04166"
+  },
+  {
+    "query": "What work combines a quantum classifier with relation prediction for rare scene graph relationships?",
+    "target": "2606.04689"
+  },
+  {
+    "query": "Can satellite embeddings capture gradual changes between ecological regions?",
+    "target": "2606.11510"
+  },
+  {
+    "query": "How do diffusion codecs balance file size, visual quality, and distortion?",
+    "target": "2606.13366"
+  },
+  {
+    "query": "Is there a wearable system that feeds torque measurements back into a whole-body manipulation policy?",
+    "target": "2606.14218"
+  },
+  {
+    "query": "How can a model keep learning after initial training without its weights drifting?",
+    "target": "2606.15734"
+  },
+  {
+    "query": "LLM memorization in generative recommendation",
+    "target": "2606.17276"
+  },
+  {
+    "query": "Can two regressions test whether variables are independent after conditioning?",
+    "target": "2606.18011"
+  },
+  {
+    "query": "VirtualMLE",
+    "target": "2606.03221"
+  },
+  {
+    "query": "Which system uses tree search to arrange an indoor 3D scene from a text description?",
+    "target": "2606.06002"
+  }
+]

@@ -5,10 +5,15 @@ from streamlit.testing.v1 import AppTest
 def test_paperpulse():
     app = AppTest.from_file("app.py", default_timeout=90).run()
     assert not app.exception
+    from storage import paths
+    import json
+    rows = json.loads(paths()[1].read_text(encoding="utf-8"))
+    query = next(r["title"] for r in rows if r.get("type") == "research" and "recent" not in r["title"].lower())
     response = [SimpleNamespace(choices=[SimpleNamespace(delta=SimpleNamespace(content="Test answer"))])]
     with patch("groq.Groq") as provider:
         provider.return_value.chat.completions.create.return_value = response
-        app.chat_input[0].set_value("LLM").run()
+        app.radio(key="search_mode").set_value("A specific paper").run()
+        app.chat_input[0].set_value(query).run()
         assert not app.exception
         msg = app.session_state["messages"][-1]
         prompt = provider.return_value.chat.completions.create.call_args.kwargs["messages"][-1]["content"]

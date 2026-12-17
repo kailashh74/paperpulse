@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "2605.02489",
+    "title": "GRAIL: A Deep-Granularity Hybrid Resonance Framework for Real-Time Agent Discovery via SLM-Enhanced Indexing"
+  },
+  {
+    "id": "2605.04797",
+    "title": "Beyond Seeing Is Believing: On Crowdsourced Detection of Audiovisual Deepfakes"
+  },
+  {
+    "id": "2605.05257",
+    "title": "Career-Aware Resume Tailoring via Multi-Source Retrieval-Augmented Generation with Provenance Tracking: A Case Study"
+  },
+  {
+    "id": "2605.07358",
+    "title": "A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications"
+  },
+  {
+    "id": "2605.09830",
+    "title": "Loom: Hybrid Retrieval-Scoring Outfit Recommendation with Semantic Material Compatibility and Occasion-Aware Embedding Priors"
+  },
+  {
+    "id": "2605.11433",
+    "title": "FedMM: Federated Collaborative Signal Quantization for Multi-Market CTR Prediction"
+  },
+  {
+    "id": "2605.12398",
+    "title": "Question Difficulty Estimation for Large Language Models via Answer Plausibility Scoring"
+  },
+  {
+    "id": "2605.12613",
+    "title": "Creating Group Rules with AI: Human-AI Collaboration in WhatsApp Moderation"
+  },
+  {
+    "id": "2605.14581",
+    "title": "A Picture is Worth a Thousand Words? An Empirical Study of Aggregation Strategies for Visual Financial Document Retrieval"
+  },
+  {
+    "id": "2605.17959",
+    "title": "Text-Video Retrieval With Global-Local Contrastive Consistency Learning"
+  },
+  {
+    "id": "2605.17994",
+    "title": "Towards Sustainable Growth: A Multi-Value-Aware Retrieval Framework for E-Commerce Search"
+  },
+  {
+    "id": "2605.18490",
+    "title": "Vector RAG vs LLM-Compiled Wiki: A Preregistered Comparison on a Small Multi-Domain Research"
+  },
+  {
+    "id": "2605.20683",
+    "title": "Layer-wise Token Compression for Efficient Document Reranking"
+  },
+  {
+    "id": "2605.21557",
+    "title": "Scalable Reinforcement Learning via Adaptive Batch Scaling"
+  },
+  {
+    "id": "2605.21783",
+    "title": "MMD-Balls as Credal Sets: A PAC-Bayesian Framework for Epistemic Uncertainty in Test-Time Adaptation"
+  },
+  {
+    "id": "2605.21969",
+    "title": "LLM Retrieval for Stable and Predictable Ad Recommendations"
+  },
+  {
+    "id": "2605.22010",
+    "title": "Uniform-in-Time Weak Propagation-of-Chaos in Shallow Neural Networks"
+  },
+  {
+    "id": "2605.22579",
+    "title": "Beyond Temperature: Hyperfitting as a Late-Stage Geometric Expansion"
+  },
+  {
+    "id": "2605.22800",
+    "title": "The Matching Principle: A Geometric Theory of Loss Functions for Nuisance-Robust Representation Learning"
+  },
+  {
+    "id": "2605.23872",
+    "title": "Training-Free Looped Transformers"
+  },
+  {
+    "id": "2605.24015",
+    "title": "Rethinking Contrastive Learning for Graph Collaborative Filtering: Limitations and a Simple Remedy"
+  },
+  {
+    "id": "2605.24072",
+    "title": "Optimal Non-Asymptotic Edgeworth Expansions for Multivariate Neural Network Outputs"
+  },
+  {
+    "id": "2605.24673",
+    "title": "Affinity Graph Connectivity in Convex Clustering"
+  },
+  {
+    "id": "2605.25648",
+    "title": "StrTransformer: Source-Wise Structured Transformers for Unsupervised Blind Source Recovery"
+  },
+  {
+    "id": "2605.26682",
+    "title": "SteelDS: A High-Resolution Video Dataset of E40 Steel Scrap for Object Detection and Instance Segmentation"
+  },
+  {
+    "id": "2605.26713",
+    "title": "Transformers Can Learn Posterior Predictive Distributions In-Context"
+  },
+  {
+    "id": "2605.26936",
+    "title": "A Bioinspired Underwater Robot with a Latch-Mediated Soft Bistable Mechanism"
+  },
+  {
+    "id": "2605.27449",
+    "title": "Checking Fact with Better Retrieval: Dynamic Contrastive Learning for Evidence Retrieval"
+  },
+  {
+    "id": "2605.27473",
+    "title": "Calibrated Inference for the Conditional Average Treatment Effect in the Few-Placebo Regime via Gaussian Processes"
+  },
+  {
+    "id": "2605.27494",
+    "title": "Grounded Cache Routing for Retrieval-Augmented Generation: When Is It Safe to Reuse an Answer?"
+  },
+  {
+    "id": "2605.27526",
+    "title": "Semiparametrically Efficient Inference for Kernel Measures of Noise Heterogeneity"
+  },
+  {
+    "id": "2605.27671",
+    "title": "Evolving and Detecting Multi-Turn Deception using Geometric Signatures"
+  },
+  {
+    "id": "2605.27917",
+    "title": "A Surveillance Evasion Game with Continuous Sensor Redeployment via Bilevel Optimization"
+  },
+  {
+    "id": "2605.27975",
+    "title": "Continual Learning in Modern Hopfield Networks with an Application to Diffusion Models"
+  },
+  {
+    "id": "2605.28078",
+    "title": "Mind the Gap: Mixtures of Gaussians in Approximate Differential Privacy"
+  },
+  {
+    "id": "2605.28136",
+    "title": "SAM-Enhanced Segmentation on Road Datasets: Balancing Critical Classes in Autonomous Driving"
+  },
+  {
+    "id": "2605.28187",
+    "title": "Whose Name Comes Up? III: Persona Prompting Effects in LLM-Based Scholar Recommendation"
+  },
+  {
+    "id": "2605.28290",
+    "title": "Adaptive Bandit Algorithms for Contextual Matching Markets"
+  },
+  {
+    "id": "2605.28367",
+    "title": "Safety-Critical Adaptive Impedance Control via Nonsmooth Control Barrier Functions under State and Input Constraints"
+  },
+  {
+    "id": "2605.29158",
+    "title": "PROTOCOL: Late Interaction Retrieval for Protein Homolog Search"
+  },
+  {
+    "id": "2605.29287",
+    "title": "UniNote: A Unified Embedding Model for Multimodal Representation and Ranking"
+  },
+  {
+    "id": "2605.29298",
+    "title": "MonoDuo: Using One Robot Arm to Learn Bimanual Policies"
+  },
+  {
+    "id": "2605.29351",
+    "title": "Attention as In-Context Empirical Bayes: A Two-Stage View via Particle Dynamics"
+  },
+  {
+    "id": "2605.29836",
+    "title": "CB-SLICE: Concept-Based Interpretable Error Slice Discovery"
+  },
+  {
+    "id": "2605.29879",
+    "title": "DGSG-Mind: Dynamic 3D Gaussian Scene Graphs for Long-Term Scene Understanding and Grounding"
+  },
+  {
+    "id": "2605.30253",
+    "title": "Wasserstein Contraction of Coordinate Ascent Variational Inference"
+  },
+  {
+    "id": "2605.30447",
+    "title": "Calibrated Preference Learning: The Case of Label Ranking"
+  },
+  {
+    "id": "2605.30625",
+    "title": "Active Timepoint Selection for Learning Measure-Valued Trajectories"
+  },
+  {
+    "id": "2605.30647",
+    "title": "Bidirectional Incremental Generalized Hybrid A*"
+  },
+  {
+    "id": "2605.31043",
+    "title": "Routing on the Stiefel Manifold: When Does Adaptive Subspace Selection Help for Cross-Domain EEG Decoding?"
+  },
+  {
+    "id": "2605.31086",
+    "title": "Beyond Static Dialogues: Benchmarking Realistic, Heterogeneous, and Evolving Long-Term Memory"
+  },
+  {
+    "id": "2605.31121",
+    "title": "TARIC: Memory-Augmented Traversability-Aware Outdoor VLN under Interrupted Semantic Cues"
+  },
+  {
+    "id": "2605.31377",
+    "title": "DynaTree: Dynamic Agentic Retrieval Tree for Time-Sensitive News Retrieval"
+  },
+  {
+    "id": "2605.31547",
+    "title": "The Dynamic-Probabilistic Consistency Gap in Chaotic Surrogate Modeling"
+  },
+  {
+    "id": "2606.00115",
+    "title": "Physics from Video: Identifiability of Time-Invariant Second-Order ODEs under Minimal Trajectory Conditions"
+  },
+  {
+    "id": "2606.00191",
+    "title": "Safe2Drive: Evaluating Safe Driving Behaviors of E2E Autonomous Driving Models"
+  },
+  {
+    "id": "2606.00419",
+    "title": "Parameter-Free and Group Conditional Online Conformal Prediction"
+  },
+  {
+    "id": "2606.00449",
+    "title": "ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement"
+  },
+  {
+    "id": "2606.00661",
+    "title": "On Median of Incomplete U-Statistics"
+  },
+  {
+    "id": "2606.00762",
+    "title": "STEM: Semantic Target Search and Exploration using MAVs in Cluttered Environments"
+  },
+  {
+    "id": "2606.00966",
+    "title": "Threading Optimization for Vision-Language-Action Model Inference in Low-Cost Smart Agricultural Manipulation"
+  },
+  {
+    "id": "2606.01600",
+    "title": "RoboTrustBench: Benchmarking the Trustworthiness of Video World Models for Robotic Manipulation"
+  },
+  {
+    "id": "2606.01843",
+    "title": "Suppressing Forgery-Specific Shortcuts for Generalizable Deepfake Detection"
+  },
+  {
+    "id": "2606.01950",
+    "title": "Learning Action-Conditional and Object-Centric Gaussian Splatting World Models for Rigid Objects"
+  },
+  {
+    "id": "2606.01992",
+    "title": "A Structured Benchmark for Text-Guided Anomaly Detection: When Language Stops Conditioning the Decision"
+  },
+  {
+    "id": "2606.02000",
+    "title": "Towards 3D-Aware Video Diffusion Models: Render-Free Human Motion Control with Mesh Tokenization"
+  },
+  {
+    "id": "2606.02211",
+    "title": "Consistency Training while Mitigating Obfuscation via Rate Matching"
+  },
+  {
+    "id": "2606.02214",
+    "title": "Do Gender Cues Affect LLM Value Trade-offs? Evidence from a Controlled Decision Benchmark"
+  },
+  {
+    "id": "2606.02417",
+    "title": "Dynamic Spectral Denoising with Global-Context Attention for Multi-Behavior Recommendation"
+  },
+  {
+    "id": "2606.02532",
+    "title": "Improving Combined Detection and Classification of TEM Defects via Mask-Conditioned Latent Diffusion Augmentation"
+  },
+  {
+    "id": "2606.02545",
+    "title": "Transferable Self-Harm Surveillance from Emergency Department Triage Notes Using an Evidence-Augmented Machine Learning Approach"
+  },
+  {
+    "id": "2606.02573",
+    "title": "HumanNOVA: Photorealistic, Universal and Rapid 3D Human Avatar Modeling from a Single Image"
+  },
+  {
+    "id": "2606.02658",
+    "title": "Fixed-Time Dynamic Landing of Quadrotors using Adaptive Unscented Kalman Filtering and Nonlinear Model Predictive Control"
+  },
+  {
+    "id": "2606.02684",
+    "title": "Filter, Then Reweight: Rethinking Optimization Granularity in On-Policy Distillation"
+  },
+  {
+    "id": "2606.02767",
+    "title": "Hybrid Adaptive Kalman Filtering for Data-Efficient Joint Tracking and Classification"
+  },
+  {
+    "id": "2606.02780",
+    "title": "Do Value Vectors in Deep Layers Need Context from the Residual Stream?"
+  },
+  {
+    "id": "2606.02831",
+    "title": "Principled Reflection Separation via Nonlinear Superposition and Feature Interaction"
+  },
+  {
+    "id": "2606.02909",
+    "title": "Scalable Derivative Gaussian Processes via Exact Gradient Reduction"
+  },
+  {
+    "id": "2606.02962",
+    "title": "Hand Trajectory Fusion for Egocentric Natural Language Query Grounding"
+  },
+  {
+    "id": "2606.03084",
+    "title": "Hierarchical Federated Learning with Dynamic Clustering and Adaptive Regularization for Robust Infrastructure Inspection"
+  },
+  {
+    "id": "2606.03114",
+    "title": "FAF-CD: Frequency-Aware Fusion for Change Detection under Imperfect Multimodal Remote Sensing"
+  },
+  {
+    "id": "2606.03221",
+    "title": "VirtualMLE: A Virtual ML Engineer that Optimizes Sequential Recommenders"
+  },
+  {
+    "id": "2606.03292",
+    "title": "Combining Statistical Features and Deep Encodings for Rehearsal-Based Class-Incremental Time Series Classification"
+  },
+  {
+    "id": "2606.03297",
+    "title": "SplitAdapter: Load-Aware Humanoid Loco-Manipulation via Factorized Adaptation"
+  },
+  {
+    "id": "2606.03304",
+    "title": "From Script to Semantics: Prompting Strategies for African NLI"
+  },
+  {
+    "id": "2606.03421",
+    "title": "Reliability-Guided Depth Fusion for Glare-Resilient Navigation Costmaps"
+  },
+  {
+    "id": "2606.03463",
+    "title": "DMF: A Deterministic Memory Framework for Conversational AI Agents"
+  },
+  {
+    "id": "2606.03556",
+    "title": "Partially Observable Adversarial Patch Attacks on Vision-Language-Action Models in Robotics"
+  },
+  {
+    "id": "2606.03620",
+    "title": "Physics-Guided Policy Optimization with Self-Distillation"
+  },
+  {
+    "id": "2606.03650",
+    "title": "CoEval: Ranking Language Models for Custom Tasks Without Labeled Data or Trustworthy Benchmarks"
+  },
+  {
+    "id": "2606.03682",
+    "title": "GN0: Toward a Unified Paradigm for Generation, Evaluation, and Policy Learning in Visual-Language Navigation"
+  },
+  {
+    "id": "2606.03685",
+    "title": "A Close Look At World Model Recovery In Supervised Fine-Tuned LLM Planners"
+  },
+  {
+    "id": "2606.03698",
+    "title": "Multi$^2$: Hierarchical Multi-Agent Decision-Making with LLM-Based Agents in Interactive Environments"
+  },
+  {
+    "id": "2606.03715",
+    "title": "Text-to-Image Models Need Less from Text Encoders Than You Think"
+  },
+  {
+    "id": "2606.03762",
+    "title": "Tool-Aware Optimization with Entropy Guidance for Efficient Agentic Reinforcement Learning"
+  },
+  {
+    "id": "2606.03763",
+    "title": "Merit or networks? What decides where research is published"
+  },
+  {
+    "id": "2606.03773",
+    "title": "KletterMix: Climbing Toward High-Quality German Pretraining Data"
+  },
+  {
+    "id": "2606.03784",
+    "title": "Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation"
+  },
+  {
+    "id": "2606.03837",
+    "title": "Where Do We (Not) Need Temporal Context in Low-Resource Video Task Adaptation?"
+  },
+  {
+    "id": "2606.03874",
+    "title": "DyaPlex: Full-Duplex Speech-Motion Model for Dyadic Interaction"
+  },
+  {
+    "id": "2606.03909",
+    "title": "SparseStreet: Sparse Gaussian Splatting for Real-Time Street Scene Simulation"
+  },
+  {
+    "id": "2606.03938",
+    "title": "q0: Primitives for Hyper-Epoch Pretraining"
+  },
+  {
+    "id": "2606.03962",
+    "title": "Using Reward Uncertainty to Induce Diverse Behaviour in Reinforcement Learning"
+  },
+  {
+    "id": "2606.04115",
+    "title": "dMX: Differentiable Mixed-Precision Assignment for Low-Precision Floating-Point Formats"
+  },
+  {
+    "id": "2606.04120",
+    "title": "SaliMory: Orchestrating Cognitive Memory for Conversational Agents"
+  },
+  {
+    "id": "2606.04130",
+    "title": "CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization"
+  },
+  {
+    "id": "2606.04158",
+    "title": "Multi-Agent Next-Best-View Optimization for Risk-Averse Planning"
+  },
+  {
+    "id": "2606.04166",
+    "title": "End-to-End Text Line Detection and Ordering"
+  },
+  {
+    "id": "2606.04167",
+    "title": "Smart Transportation Without Neurons -- Fair Metro Network Expansion with Tabular Reinforcement Learning"
+  },
+  {
+    "id": "2606.04177",
+    "title": "A Systematic Analysis of Linguistic Features in AI-Generated Text Detection Across Domains and Models"
+  },
+  {
+    "id": "2606.04180",
+    "title": "KODA: Contrastive Representation Comparison and Alignment for Vision-Language Foundation Models"
+  },
+  {
+    "id": "2606.04182",
+    "title": "Exact Unlearning in Reinforcement Learning"
+  },
+  {
+    "id": "2606.04223",
+    "title": "Consensus is Strategically Insufficient: Reasoning-Trace Disagreement as a Knowledge-Representation Signal"
+  },
+  {
+    "id": "2606.04227",
+    "title": "Incremental Sheaf Cohomology on Cellular Complexes: O(1)-in-n Lazy Edit Processing under Bounded Local Geometry"
+  },
+  {
+    "id": "2606.04319",
+    "title": "PureLight: Learning Complex Luminaires with Light Tracing"
+  },
+  {
+    "id": "2606.04340",
+    "title": "Noisy memory encoding explains negative polarity illusions"
+  },
+  {
+    "id": "2606.04410",
+    "title": "Ultra-Fast Neural Video Compression"
+  },
+  {
+    "id": "2606.04446",
+    "title": "D^2SD: Accelerating Speculative Decoding with Dual Diffusion Draft Models"
+  },
+  {
+    "id": "2606.04552",
+    "title": "LDARNet: DNA Adaptive Representation Network with Learnable Tokenization for Genomic Modeling"
+  },
+  {
+    "id": "2606.04680",
+    "title": "Read What You Hear: Reference-Free Hypotheses Evaluation with Acoustic Discrepancy"
+  },
+  {
+    "id": "2606.04689",
+    "title": "QPredSGG: Hybrid Quantum Predicate Learning for Long-Tailed Scene Graph Generation"
+  },
+  {
+    "id": "2606.04845",
+    "title": "Bayesian learning for the stochastic shortest path problem"
+  },
+  {
+    "id": "2606.04987",
+    "title": "DeliChess: A Multi-party Dialogue Dataset for Deliberation in Chess Puzzle Solving"
+  },
+  {
+    "id": "2606.04994",
+    "title": "New Benchmarking Shows Limited Generalization Power of TCR Antigenic Epitope Prediction Models"
+  },
+  {
+    "id": "2606.05031",
+    "title": "MetaPoint: Unlocking Precise Spatial Control in Agentic Visual Generation"
+  },
+  {
+    "id": "2606.05046",
+    "title": "Graph Cascades: Contagion-Based Mesoscopic Rewiring for Structure-Aware Graph Machine Learning"
+  },
+  {
+    "id": "2606.05071",
+    "title": "InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space"
+  },
+  {
+    "id": "2606.05308",
+    "title": "Statistically Reliable LLM-Based Ranking Evaluation via Prediction-Powered Inference"
+  },
+  {
+    "id": "2606.05336",
+    "title": "Self-supervised User Profile Generation for Personalization"
+  },
+  {
+    "id": "2606.05382",
+    "title": "Synthetic Contrastive Reasoning for Multi-Table Q&A"
+  },
+  {
+    "id": "2606.05400",
+    "title": "LeanMarathon: Toward Reliable AI Co-Mathematicians through Long-Horizon Lean Autoformalization"
+  },
+  {
+    "id": "2606.05408",
+    "title": "Mutation Without Variation: Convergence Dynamics in LLM-Driven Program Evolution"
+  },
+  {
+    "id": "2606.05429",
+    "title": "Minimizing the Hidden Cost of Scales: Graph-Guided Ultra-Low-Bit Quantization for Large Language Models"
+  },
+  {
+    "id": "2606.05462",
+    "title": "A Two-Channel F-Transform Representation for Early Trajectory Characterization in Iterated Correlation Dynamics"
+  },
+  {
+    "id": "2606.05556",
+    "title": "Field Validation of a Multi-Resolution ConvLSTM Framework for Retaining Wall Deformation Prediction"
+  },
+  {
+    "id": "2606.05647",
+    "title": "Coding with \"Enemy\": Can Human Developers Detect AI Agent Sabotage?"
+  },
+  {
+    "id": "2606.05649",
+    "title": "Diff2SP: Diffusion Models for Correlated Scenario Generation in Stochastic Programming"
+  },
+  {
+    "id": "2606.05692",
+    "title": "Benchmarking Counterfactual Prediction in Epidemic Time Series with Time-Varying Interventions"
+  },
+  {
+    "id": "2606.05708",
+    "title": "Real-Time Threat Detection from Surveillance Cameras using Machine Learning"
+  },
+  {
+    "id": "2606.05737",
+    "title": "Let It Be Simple: One-Step Action Generation for Vision-Language-Action Models"
+  },
+  {
+    "id": "2606.05804",
+    "title": "Can LLMs Be Constrained to the Past? Improving Knowledge Cutoff through Recall-Based Prompting"
+  },
+  {
+    "id": "2606.05843",
+    "title": "Mechanistic Insights into Functional Sparsity in Multimodal LLMs via CoRe Heads"
+  },
+  {
+    "id": "2606.05880",
+    "title": "TAGA: Terrain-aware Active Gaze Learning for Generalizable Agile Humanoid Locomotion"
+  },
+  {
+    "id": "2606.05885",
+    "title": "When Denser Credit Is Not Enough: Evidence-Calibrated Policy Optimization for Long-Horizon LLM Agent Training"
+  },
+  {
+    "id": "2606.05917",
+    "title": "MemoryCard: Topic-Aware Multi-Modal Clue Compression for Long-Video Question Answering"
+  },
+  {
+    "id": "2606.05986",
+    "title": "AttackPathGNN: Cross-function vulnerability detection in smart contracts using state interference graphs and conjunction pooling"
+  },
+  {
+    "id": "2606.06002",
+    "title": "Global-Local Monte Carlo Tree Search in Vision-Language Models for Text-to-3D Indoor Scene Generation"
+  },
+  {
+    "id": "2606.06039",
+    "title": "Texture-preserving implicit neural representation for Cone beam CT truncated reconstruction"
+  },
+  {
+    "id": "2606.06049",
+    "title": "L-SDPPO: Policy Optimization of Spiking Diffusion Policy for Intra-vehicular Robotic Manipulation"
+  },
+  {
+    "id": "2606.06056",
+    "title": "Metamorphic Testing with the Rashomon Set: Explanation Faithfulness in Machine Learning"
+  },
+  {
+    "id": "2606.06094",
+    "title": "Integrating Mechanistic and Data-Driven Models for Neurological Disorders through Differentiable Programming"
+  },
+  {
+    "id": "2606.06168",
+    "title": "ProSarc: Prosody-Aware Sarcasm Recognition Framework via Temporal Prosodic Incongruity"
+  },
+  {
+    "id": "2606.06183",
+    "title": "Revisiting Lexicon Evaluation in Unsupervised Word Discovery"
+  },
+  {
+    "id": "2606.06212",
+    "title": "Evaluating Agentic Configuration Repair for Computer Networks"
+  },
+  {
+    "id": "2606.06286",
+    "title": "LLMs Can Leak Training Data But Do They Want To? A Propensity-Aware Evaluation of Memorization in LLMs"
+  },
+  {
+    "id": "2606.06312",
+    "title": "Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments"
+  },
+  {
+    "id": "2606.09473",
+    "title": "Report the Floor: A Training-Free Conformal Interval Is a Mandatory Baseline for Probabilistic Time-Series Forecasting"
+  },
+  {
+    "id": "2606.10324",
+    "title": "Rank Collapse, Fixed Points, and the Renormalization Group Structure of MLP Residual Networks"
+  },
+  {
+    "id": "2606.10357",
+    "title": "Atomic Intent Reasoning: Bringing LLM Semantics to Industrial Cross-Domain Recommendations"
+  },
+  {
+    "id": "2606.11510",
+    "title": "Continuous biome representations from Earth observation embeddings"
+  },
+  {
+    "id": "2606.11687",
+    "title": "DroneShield-AI: A Multi-Modal Sensor Fusion Framework for Real-Time Autonomous Drone Threat Detection, Behavioral Intent Classification, and Swarm Intelligence in Contested Airspace"
+  },
+  {
+    "id": "2606.11907",
+    "title": "Tail-Aware Adaptive-k: Query-Adaptive Context Selection for Retrieval-Augmented Generation"
+  },
+  {
+    "id": "2606.12633",
+    "title": "ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation"
+  },
+  {
+    "id": "2606.12635",
+    "title": "CD-RCM: Generalizable Continuous-Depth Novel View Synthesis for Reflectance Confocal Microscopy"
+  },
+  {
+    "id": "2606.12790",
+    "title": "GENIE: A Fine-Grained Measure for Novelty"
+  },
+  {
+    "id": "2606.12869",
+    "title": "Learning Task-Aware Sampling with Shared Saliency through Density-Equalizing Mappings"
+  },
+  {
+    "id": "2606.12903",
+    "title": "X-MADAM-RAG: Diagnosing and Handling Chinese-English Evidence Conflict in Retrieval-Augmented Generation"
+  },
+  {
+    "id": "2606.12941",
+    "title": "Multi-Turn Reasoning When Context Arrives in Pieces: Scalable Sharding and Memory-Augmented RL"
+  },
+  {
+    "id": "2606.13253",
+    "title": "Towards Personalized Federated Learning for Dysarthric Speech Recognition"
+  },
+  {
+    "id": "2606.13256",
+    "title": "Humor Style Drives Laughter, Topic Shapes Acceptability: Evaluating Bilingual Personal and Political Robot-Delivered AI Jokes"
+  },
+  {
+    "id": "2606.13282",
+    "title": "ERTS: Adversarial Robustness Testing of Ethical AI via Semantic Perturbation in a Bounded Consequence Space"
+  },
+  {
+    "id": "2606.13295",
+    "title": "Simultaneous Latent Budget Trees for Stratified Classification"
+  },
+  {
+    "id": "2606.13366",
+    "title": "Dual-Constrained Diffusion Image Compression for Operational Rate-Distortion-Perception Optimization"
+  },
+  {
+    "id": "2606.13742",
+    "title": "A fully GPU-based workflow for building physics emulators of hypersonic flows"
+  },
+  {
+    "id": "2606.13794",
+    "title": "An integrated interpretable control effectiveness learning and nonlinear control allocation methodology for overactuated aircrafts"
+  },
+  {
+    "id": "2606.13896",
+    "title": "How do Self-Supervised Remote Sensing Vision Models Transfer to Downstream Tasks?"
+  },
+  {
+    "id": "2606.13898",
+    "title": "HiLo-Token: Input-Adaptive High-Low Frequency Token Compression for Efficient Image Editing"
+  },
+  {
+    "id": "2606.13949",
+    "title": "Minim: Privacy-Aware Minimal View for Agents via Trusted Local Sanitization"
+  },
+  {
+    "id": "2606.13970",
+    "title": "An Attention-based Model for Robust Forecasting with Missing Modality"
+  },
+  {
+    "id": "2606.14005",
+    "title": "Context-Guided Semantic Alignment for Feature Fusion Networks"
+  },
+  {
+    "id": "2606.14035",
+    "title": "Toward 360-Degree Indoor Panorama Editing via Tuning-Free Diffusion Model with Refocusing Cross-Attention"
+  },
+  {
+    "id": "2606.14117",
+    "title": "A Two-Stage Statistical Framework for Evaluating Associative Interference in Large Language Models"
+  },
+  {
+    "id": "2606.14119",
+    "title": "FactoryLLM: A Safe and Open-Source AI Playground for Evaluating LLMs in Smart Factories"
+  },
+  {
+    "id": "2606.14130",
+    "title": "Contract-Based Compositional Shielding for Safe Multi-Agent Reinforcement Learning"
+  },
+  {
+    "id": "2606.14217",
+    "title": "Curvature-Informed Potential Energy Surface for Protein-Ligand Binding Affinity Prediction"
+  },
+  {
+    "id": "2606.14218",
+    "title": "Universal Manipulation Exoskeleton: Learning Compliant Whole-body Policies with Real-time Torque Feedback"
+  },
+  {
+    "id": "2606.14249",
+    "title": "HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry"
+  },
+  {
+    "id": "2606.14278",
+    "title": "Does the Judge Prefer English? Evaluating Language-Switching Invariance in LLM-as-a-Judge"
+  },
+  {
+    "id": "2606.14346",
+    "title": "Squeeze-Release: Iterative Pruning with Exact Structural Minimization"
+  },
+  {
+    "id": "2606.14351",
+    "title": "ForceForget: Reinforcement Concept Removal for Enhancing Safety in Text-to-Image Models"
+  },
+  {
+    "id": "2606.14466",
+    "title": "The Perceived Fragility of Explanations in Audio Models: Manipulation of Attribution with Unchanged Predictions"
+  },
+  {
+    "id": "2606.14620",
+    "title": "Neither Parallel Nor Sequential: How DiffusionGemma Actually Commits Tokens"
+  },
+  {
+    "id": "2606.14626",
+    "title": "Characterizing Cultural Localization in AI-Generated Stories"
+  },
+  {
+    "id": "2606.14702",
+    "title": "OmniVideo-100K: A Dataset for Audio-Visual Reasoning through Structured Scripts and Evidence Chains"
+  },
+  {
+    "id": "2606.15277",
+    "title": "Guiding Federated Graph Recommendation with LLM-encoded knowledge"
+  },
+  {
+    "id": "2606.15522",
+    "title": "NIMO: A Software Platform for Closed-Loop Materials Exploration with Diverse AI Algorithms"
+  },
+  {
+    "id": "2606.15587",
+    "title": "Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments"
+  },
+  {
+    "id": "2606.15645",
+    "title": "TO-SoFiT: Topology Optimization of Hydraulic Soft Fish Tail Design for programmable undulating locomotion"
+  },
+  {
+    "id": "2606.15734",
+    "title": "Retrievable Gradients: Continual Post-Training Without Cumulative Weight Drift"
+  },
+  {
+    "id": "2606.15918",
+    "title": "Energy-Efficient Arm Reaching for a Humanoid Robot via Deep Reinforcement Learning with Identified Power Models"
+  },
+  {
+    "id": "2606.15964",
+    "title": "PromptShift-CRC: Drift-Aware Conformal Risk Control for Foundation Models Under Prompt and Domain Shift"
+  },
+  {
+    "id": "2606.16301",
+    "title": "One-Step Generalization Ratio Guided Optimization for Domain Generalization"
+  },
+  {
+    "id": "2606.16370",
+    "title": "ART-Glove: Articulated Tactile Glove for Contact-Grounded Dexterous Interaction Capture"
+  },
+  {
+    "id": "2606.16413",
+    "title": "An Augmented Reality Brain-Robot Interface for Generalist Robot Arm Manipulation"
+  },
+  {
+    "id": "2606.16470",
+    "title": "Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands"
+  },
+  {
+    "id": "2606.16890",
+    "title": "Compositional Reasoning Depth Predicts Clinical AI Failure: Empirical Evidence Consistent with Transformer Compositionality Limits in Electronic Health Record Question Answering"
+  },
+  {
+    "id": "2606.16923",
+    "title": "MA-SBI: Misspecification-Aware Simulation-Based Inference via Side-Channel Guidance"
+  },
+  {
+    "id": "2606.17040",
+    "title": "R2RDreamer: 3D-aware Data Augmentation for Spatially-generalized 2D Manipulation Policies"
+  },
+  {
+    "id": "2606.17188",
+    "title": "Not Truly Multilingual: Script Consistency as a Missing Dimension in VLM Evaluation"
+  },
+  {
+    "id": "2606.17256",
+    "title": "Contrastive Action-Image Pre-training for Visuomotor Control"
+  },
+  {
+    "id": "2606.17267",
+    "title": "Bayesian Poisson-Randomized Gamma Tensor Factorization with Application to International Trade Flows"
+  },
+  {
+    "id": "2606.17276",
+    "title": "On the Memorization Behavior of LLMs in Generative Recommendation: Observations, Implications, and Training Strategies"
+  },
+  {
+    "id": "2606.17289",
+    "title": "Nothing from Something: Can a Language Model Discover 0?"
+  },
+  {
+    "id": "2606.17319",
+    "title": "Tight $L_\\infty$ Sample Complexity for Low-Degree and Sparse Boolean Polynomials"
+  },
+  {
+    "id": "2606.17339",
+    "title": "SpeechDx: A Multi-Task Benchmark for Clinical Speech AI"
+  },
+  {
+    "id": "2606.17383",
+    "title": "Model Validation of Agentic AI Systems: A POMDP-Based Framework for Belief-State, Forecast, and Policy Validation"
+  },
+  {
+    "id": "2606.17456",
+    "title": "Embodiment Shapes Rolling Behavior in a Multimodal Infant Model"
+  },
+  {
+    "id": "2606.17609",
+    "title": "The Benchmark Illusion: Pruned LLMs Can Pass Multiple Choice but Fail to Answer"
+  },
+  {
+    "id": "2606.17665",
+    "title": "Non-asymptotic Tail Bounds for the Kostlan--Shub--Smale Field: Tensor PCA and Spherical $k$-Spin Complexity"
+  },
+  {
+    "id": "2606.17713",
+    "title": "Heterogeneous SAR-optical fusion for near-real-time land use and land cover mapping under cloud contamination: A novel framework and global benchmark dataset"
+  },
+  {
+    "id": "2606.17831",
+    "title": "Accountability in Autonomous Drone-Based Firefighting: Insights From a Field Trial"
+  },
+  {
+    "id": "2606.17846",
+    "title": "Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models"
+  },
+  {
+    "id": "2606.17916",
+    "title": "Nested Sampling: A Critical and Comprehensive Theoretical Guide"
+  },
+  {
+    "id": "2606.17972",
+    "title": "SegDINO: Introducing Multi-Scale Structure into DINO for Efficient Medical Image Segmentation"
+  },
+  {
+    "id": "2606.18011",
+    "title": "Fast Nonparametric Conditional Independence Testing via Two-Stage Regression"
+  },
+  {
+    "id": "2606.18132",
+    "title": "Knowledge Reutilization in Meta-Reinforcement Learning"
+  },
+  {
+    "id": "2606.18222",
+    "title": "Darshana Graph: A Parallel Commentary Corpus for Comparative Indian Philosophy, with Stylometric and Exploratory Graph Analyses"
+  },
+  {
+    "id": "2606.18247",
+    "title": "Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement"
+  },
+  {
+    "id": "2606.18381",
+    "title": "SproutRAG: Attention-Guided Tree Search with Progressive Embeddings for Long-Document RAG"
+  },
+  {
+    "id": "2606.18426",
+    "title": "VEGA: Learning Navigation VLAs from In-the-Wild Egocentric Video with Geometric Trajectory Supervision"
+  },
+  {
+    "id": "2606.18516",
+    "title": "Task Allocation and Motion Planning in Dynamic, Cluttered Environments via CBBA and Graphs of Convex Sets"
+  },
+  {
+    "id": "2606.18557",
+    "title": "DeFAb: A Verifiable Benchmark for Defeasible Abduction in Foundation Models"
+  },
+  {
+    "id": "2606.18586",
+    "title": "APT: Atomic Physical Transitions for Causal Video-Language Understanding"
+  },
+  {
+    "id": "2606.18721",
+    "title": "Rethinking the Pointer Loss in Table Structure Recognition: Geometry-Aware Pointer Loss for Spatial Locality"
+  },
+  {
+    "id": "2606.18732",
+    "title": "Low-Cost Neuromorphic Fall Detection Using Synthetic Event Data and Hybrid SNNs"
+  },
+  {
+    "id": "2606.18747",
+    "title": "Generating Natural and Expressive Robot Gestures through Iterative Reinforcement Learning with Human Feedback using LLMs"
+  },
+  {
+    "id": "2606.18759",
+    "title": "A Neural Network Framework for Geodesic-Like Curve Computation on Parametric Surfaces"
+  },
+  {
+    "id": "2606.18772",
+    "title": "HALOMI: Learning Humanoid Loco-Manipulation with Active Perception from Human Demonstrations"
+  },
+  {
+    "id": "2606.18790",
+    "title": "Closing the Loop: PID Feedback Control for Interpretable Activation Steering in Symbolic Music Generation"
+  },
+  {
+    "id": "2606.18797",
+    "title": "Beyond Scalar Scores: Exploring LLM-based Metrics for Clinical Significance Evaluation in Radiology Reports"
+  },
+  {
+    "id": "2606.18860",
+    "title": "Quantification of Uncertainty with Adversarial Models in Medical Image Segmentation"
+  },
+  {
+    "id": "2606.18861",
+    "title": "URDF Synthesis from RGB-D Sequences via Differentiable Joint Inference and Energy-Consistent Verification"
+  },
+  {
+    "id": "2606.18890",
+    "title": "Skill-Guided Continuation Distillation for GUI Agents"
+  },
+  {
+    "id": "2606.18898",
+    "title": "Anomaly Detection for Sparse and Irregular Multivariate Time Series with Latent SDEs"
+  },
+  {
+    "id": "2606.19036",
+    "title": "Geometric and Stochastic Analysis of Discontinuities in Sparse Mixture-of-Experts"
+  },
+  {
+    "id": "2606.19053",
+    "title": "Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: From Evaluation to Diagnosis"
+  },
+  {
+    "id": "2606.19062",
+    "title": "DREAM: Extending Vision-Language Models with Dual-Objective Encoding for Cross-Modal Retrieval"
+  },
+  {
+    "id": "2606.19101",
+    "title": "Structure Over Nonlinearity: Explicit Interaction Architectures for Dynamical Learning"
+  },
+  {
+    "id": "2606.19245",
+    "title": "TxBench-PP: Analyzing AI Agent Performance on Small-Molecule Preclinical Pharmacology"
+  },
+  {
+    "id": "2606.19297",
+    "title": "Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models"
+  },
+  {
+    "id": "2606.19303",
+    "title": "P-K-GCN: Physics-augmented Koopman-enhanced Graph Convolutional Network for Deep Spatiotemporal Super-resolution"
+  },
+  {
+    "id": "2606.19338",
+    "title": "Beyond the Current Observation: Evaluating Multimodal Large Language Models in Controllable Non-Markov Games"
+  },
+  {
+    "id": "2606.19340",
+    "title": "Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning"
+  },
+  {
+    "id": "2612.04884",
+    "title": "Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation"
+  },
+  {
+    "id": "2612.08384",
+    "title": "Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It"
+  },
+  {
+    "id": "2612.08890",
+    "title": "A Sample Complexity Bound for Deep Neural Networks with Frobenius and Operator Norm Constraints"
+  },
+  {
+    "id": "2612.10612",
+    "title": "On Identifying Optimal Units with Partially Specified Causal Models"
+  },
+  {
+    "id": "2612.11358",
+    "title": "Posterior-Width UCB: Nearly Tight Bayesian Cumulative Regret Bound via Sharp Exploration Coefficients"
+  },
+  {
+    "id": "2612.11997",
+    "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination"
+  },
+  {
+    "id": "2612.12212",
+    "title": "DepMem: Reusable Dependency Memory for Syntax-Conditioned Lexical Reconstruction"
+  },
+  {
+    "id": "2612.12396",
+    "title": "Adaptive Sampling Gradient Tracking Algorithms for Decentralized Stochastic Optimization"
+  },
+  {
+    "id": "2612.12661",
+    "title": "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR"
+  },
+  {
+    "id": "2612.12664",
+    "title": "Who Translated the Buddha's Word? TripitakaBench: Attributing, Dating, and Classifying a Millennium of Chinese Sutras"
+  },
+  {
+    "id": "2612.13021",
+    "title": "Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation"
+  },
+  {
+    "id": "2612.13331",
+    "title": "Finite-particle bias correction for entropy-regularised mean-field optimisation"
+  },
+  {
+    "id": "2612.13423",
+    "title": "Sample Frequencies Are Not Probabilities: Label-Free Thresholds for Set-Valued Self-Consistency"
+  },
+  {
+    "id": "2612.13552",
+    "title": "Training Language Models to Orchestrate Their Own Exploration"
+  },
+  {
+    "id": "2612.13650",
+    "title": "When Early Offline Evaluation Rejects Better Conversion Models"
+  },
+  {
+    "id": "2612.13892",
+    "title": "Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling"
+  },
+  {
+    "id": "2612.13980",
+    "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs"
+  },
+  {
+    "id": "2612.14010",
+    "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?"
+  },
+  {
+    "id": "2612.14076",
+    "title": "Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries"
+  },
+  {
+    "id": "2612.14331",
+    "title": "Towards Autonomous Scientific Intelligence"
+  },
+  {
+    "id": "2612.14388",
+    "title": "RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies"
+  },
+  {
+    "id": "2612.14415",
+    "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA"
+  },
+  {
+    "id": "2612.14475",
+    "title": "FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs"
+  },
+  {
+    "id": "2612.14487",
+    "title": "Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation"
+  },
+  {
+    "id": "2612.14494",
+    "title": "Same Pose, Different Pieces: Aligning and Canonicalizing Partial Point Clouds Across Object Categories via Semantically Guided SO(3)-Equivariant Pooling"
+  },
+  {
+    "id": "2612.14519",
+    "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation"
+  },
+  {
+    "id": "2612.14553",
+    "title": "Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction"
+  },
+  {
+    "id": "2612.14564",
+    "title": "Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement"
+  },
+  {
+    "id": "2612.14636",
+    "title": "Scaling Trajectory Evolution for Long-Horizon Search Agents"
+  },
+  {
+    "id": "2612.14716",
+    "title": "Topology-Aware Skein Transformers for Branching Connectivity Inference and Occluded Tree Reconstruction from 3D Point Clouds"
+  },
+  {
+    "id": "2612.14741",
+    "title": "DiffNeuron: Decoding Latent Differential Knowledge in Vision Foundation Models"
+  },
+  {
+    "id": "2612.14830",
+    "title": "CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation"
+  },
+  {
+    "id": "2612.14873",
+    "title": "From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL"
+  },
+  {
+    "id": "2612.14890",
+    "title": "One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning"
+  },
+  {
+    "id": "2612.14907",
+    "title": "RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation"
+  },
+  {
+    "id": "2612.14983",
+    "title": "Evolution of Residual Populations in nGPT"
+  },
+  {
+    "id": "2612.15036",
+    "title": "Rethinking Image Immunization for Transferable and Purification-Robust Protection"
+  },
+  {
+    "id": "2612.15047",
+    "title": "Pot of Gold: Efficient and Performant Evolutionary Policy Mixtures for Deep Reinforcement Learning"
+  },
+  {
+    "id": "2612.15159",
+    "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share"
+  },
+  {
+    "id": "2612.15171",
+    "title": "FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning"
+  },
+  {
+    "id": "2612.15283",
+    "title": "AI agents write the fastest GPU molecular dynamics engine"
+  },
+  {
+    "id": "2612.15303",
+    "title": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?"
+  },
+  {
+    "id": "2612.15311",
+    "title": "Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models"
+  },
+  {
+    "id": "2612.15364",
+    "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation"
+  },
+  {
+    "id": "2612.15377",
+    "title": "SpectroBench: Can Vision-Language Models Read and Draw Voice?"
+  },
+  {
+    "id": "2612.15402",
+    "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing"
+  },
+  {
+    "id": "2612.15488",
+    "title": "On the science of autonomous research and discovery I"
+  }
+]

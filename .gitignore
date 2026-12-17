@@ -12,3 +12,10 @@ index.lock
 .last_refresh
 benchmark.log
 eval_results.json
+/local-backups/
+/.venv/
+experiments/query_adapter.npy
+.pytest_cache/
+/docs/*.pdf
+.refresh.lock
+.catalog/

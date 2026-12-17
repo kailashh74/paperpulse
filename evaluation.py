@@ -21,14 +21,12 @@ Run:
 
 import json
 import numpy as np
-import faiss
+from retriever import Retriever
 import time
 import argparse
 import os
 from pathlib import Path
-from encoder import load_encoder
-from search_text import tokens, semantic_query
-from rank_bm25 import BM25Okapi
+
 
 # ── Ground truth benchmark ────────────────────────────────────
 # Each entry: (query, [keywords that must appear in a relevant result])
@@ -106,7 +104,7 @@ BENCHMARK = [
     ),
     (
         "How do large language models generate computer code?",
-        ["code generation", "code synthesis", "program synthesis", "copilot", "codex"]
+        ["code generation", "code synthesis", "program synthesis", "copilot"]
     ),
     (
         "How are AI systems tested for safety and robustness?",
@@ -154,56 +152,27 @@ def ndcg_at_k(retrieved: list, keywords: list, k: int) -> float:
         (1.0 if is_relevant(r, keywords) else 0.0) / np.log2(i + 2)
         for i, r in enumerate(top)
     )
-    # Ideal DCG: all top results are relevant
+    # Legacy diagnostic assumes k possible keyword matches in the corpus.
     idcg = sum(1.0 / np.log2(i + 2) for i in range(min(k, len(top))))
     return dcg / idcg if idcg > 0 else 0.0
 
 
-def run_semantic(model, index, metadata, query: str, k: int):
-    """Pure semantic retrieval."""
-    start = time.time()
-    vec = model.encode([semantic_query(query)], normalize_embeddings=True)
-    scores, indices = index.search(np.array(vec, dtype="float32"), k)
-    latency = (time.time() - start) * 1000
-    results = []
-    for s, i in zip(scores[0], indices[0]):
-        if i != -1 and i < len(metadata):
-            r = metadata[i].copy()
-            r["score"] = float(s)
-            r["sem_score"] = float(s)
-            results.append(r)
-    return results, latency
-
-
-def run_hybrid(model, index, bm25, metadata, query, k):
-    from retriever import Retriever
-    r = Retriever.__new__(Retriever)
-    r.model, r.index, r.bm25, r.metadata = model, index, bm25, metadata
+def timed_search(retriever, query, k, hybrid):
     start = time.perf_counter()
-    results = r.retrieve(query, k)
-    return results, (time.perf_counter()-start)*1000
+    hits = retriever.retrieve(query, k, hybrid=hybrid)
+    return hits, (time.perf_counter() - start) * 1000
+
 
 def evaluate(k_values=(1, 5, 10), save=True):
-    BASE = Path(os.path.dirname(os.path.abspath(__file__)))
-    from storage import paths
-    index_path, meta_path = paths()
-
-    if not index_path.exists():
-        print("No faiss.index found. Run live_ingest.py first.")
-        return
-
-    print("Loading index and model...")
-    model    = load_encoder()
-    index    = faiss.read_index(str(index_path))
-    with open(meta_path, encoding="utf-8") as f:
-        metadata = json.load(f)
-
-    research = [m for m in metadata if m.get("type") == "research"]
-    print(f"Index: {index.ntotal} total | {len(research)} arXiv papers")
-
-    print("Building BM25...")
-    bm25 = BM25Okapi([tokens(doc["text"]) for doc in metadata])
-
+    if not k_values or min(k_values) < 1:
+        raise ValueError("Choose positive retrieval depths")
+    retriever = Retriever()
+    index = retriever.index
+    if not index.ntotal:
+        raise RuntimeError("Run live_ingest.py first")
+    research = [m for m in retriever.metadata if m.get("type") == "research"]
+    retriever.retrieve("warm up")
+    failures = []
     max_k = max(k_values)
 
     # ── Per-query results ──────────────────────────────────────
@@ -216,9 +185,11 @@ def evaluate(k_values=(1, 5, 10), save=True):
     print("─" * 75)
 
     for query, keywords in BENCHMARK:
-        sem_results, sem_lat = run_semantic(model, index, metadata, query, max_k)
-        hyb_results, hyb_lat = run_hybrid(model, index, bm25, metadata, query, max_k)
+        sem_results, sem_lat = timed_search(retriever, query, max_k, False)
+        hyb_results, hyb_lat = timed_search(retriever, query, max_k, True)
 
+        if not hit_at_k(sem_results, keywords, max_k) and not hit_at_k(hyb_results, keywords, max_k):
+            failures.append(query)
         sem_latencies.append(sem_lat)
         hyb_latencies.append(hyb_lat)
 
@@ -274,22 +245,11 @@ def evaluate(k_values=(1, 5, 10), save=True):
     print(f"\n{'='*65}")
     print("FAILURE ANALYSIS — queries where both retrievers failed")
     print(f"{'='*65}")
-    failures = []
-    for i, (query, keywords) in enumerate(BENCHMARK):
-        sem_results, _ = run_semantic(model, index, metadata, query, 5)
-        hyb_results, _ = run_hybrid(model, index, bm25, metadata, query, 5)
-        sem_hit = any(is_relevant(r, keywords) for r in sem_results[:5])
-        hyb_hit = any(is_relevant(r, keywords) for r in hyb_results[:5])
-        if not sem_hit and not hyb_hit:
-            failures.append(query)
-            print(f"  ✗ {query}")
-            if hyb_results:
-                print(f"    Best hybrid result: {hyb_results[0].get('title','')[:70]}")
-
+    for query in failures:
+        print(query)
     if not failures:
-        print("  None — both retrievers found relevant results for all queries.")
+        print("At least one retriever found a match for each query.")
 
-    # ── Save results ───────────────────────────────────────────
     results_dict = {
         "index_stats": {
             "total_chunks": int(index.ntotal),
@@ -331,8 +291,8 @@ def evaluate(k_values=(1, 5, 10), save=True):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="PaperPulse Retrieval Evaluation")
     parser.add_argument("--k", nargs="+", type=int, default=[1, 5, 10],
-                        help="K values for Recall/Precision/NDCG (default: 1 5 10)")
-    parser.add_argument("--save", action="store_true", default=True,
+                        help="K values for Hit/Precision/NDCG (default: 1 5 10)")
+    parser.add_argument("--save", action="store_true", default=False,
                         help="Save results to eval_results.json")
     args = parser.parse_args()
     evaluate(k_values=tuple(args.k), save=args.save)

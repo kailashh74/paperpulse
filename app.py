@@ -1,12 +1,11 @@
-from recent import recent_request, recent_results
+from routing import search_sources, excerpts
 import streamlit as st
 from retriever import Retriever
 from groq import Groq
 from pathlib import Path
 from datetime import datetime, timedelta
 from dotenv import load_dotenv
-import os, json, threading, time
-import numpy as np
+import os, json, threading
 
 load_dotenv(Path(__file__).with_name(".env"))
 
@@ -111,36 +110,15 @@ section[data-testid="stSidebar"]{display:none!important;}
 """, unsafe_allow_html=True)
 
 # ── Scheduler ─────────────────────────────────────────────────
-_scheduler_lock = threading.Lock()
-_scheduler_running = False
-
-def _run_scheduler():
-    import schedule as sch
-    def _job():
-        try:
-            from live_ingest import run_update
-            run_update()
-        except Exception as e:
-            print(f"[Scheduler] Error: {e}")
-    from live_ingest import LAST_REFRESH
-    from storage import paths
-    stamp = LAST_REFRESH if LAST_REFRESH.exists() else paths()[1]
-    if not stamp.exists() or time.time() - stamp.stat().st_mtime >= 86400:
-        _job()
-    sch.every().day.do(_job)
-    while True:
-        sch.run_pending()
-        time.sleep(3600)
-
 @st.cache_resource
 def start_scheduler():
-    global _scheduler_running
-    with _scheduler_lock:
-        if not _scheduler_running:
-            threading.Thread(target=_run_scheduler, daemon=True).start()
-            _scheduler_running = True
+    from live_ingest import refresh_loop
+    stop = threading.Event()
+    threading.Thread(target=refresh_loop, args=(stop,), daemon=True).start()
+    return stop
 
-start_scheduler()
+if os.getenv("PAPERPULSE_AUTO_REFRESH", "1") != "0":
+    start_scheduler()
 
 # ── Core ──────────────────────────────────────────────────────
 def chat_completion(**kwargs):
@@ -150,7 +128,7 @@ def chat_completion(**kwargs):
         st.error(f"Generation service unavailable: {type(exc).__name__}. Check your API key and model settings.")
         st.stop()
 
-@st.cache_resource
+@st.cache_resource(max_entries=1)
 def load_retriever(index_path, metadata_path):
     return Retriever(index_path=index_path, meta_path=metadata_path)
 
@@ -170,7 +148,7 @@ BASE = Path(os.path.dirname(os.path.abspath(__file__)))
 meta = retriever.metadata
 research = [m for m in meta if m.get("type") == "research"]
 paper_count = len(research)
-total_chunks = len(meta)
+total_chunks = retriever.stored_count
 
 latest_ts = max((r.get("timestamp","") for r in research), default="") if research else ""
 try:
@@ -218,7 +196,7 @@ with left:
     st.markdown('<div class="pp-section">Index</div>', unsafe_allow_html=True)
     c1, c2 = st.columns(2)
     with c1: st.metric("Papers", f"{paper_count:,}")
-    with c2: st.metric("Chunks", f"{total_chunks:,}")
+    with c2: st.metric("Stored rows", f"{total_chunks:,}")
 
     last_upd = st.session_state.get("last_update", datetime.now())
     st.markdown(f"""
@@ -457,6 +435,8 @@ Generate 6 digests:"""
         # same off-topic guard, same prompt, same response style.
         pending = st.session_state.pending_query
         st.session_state.pending_query = None
+        search_mode = st.radio("Search for", ["Papers on a topic", "A specific paper"],
+                               horizontal=True, key="search_mode")
         typed = st.chat_input("Ask about AI research...")
         query = pending or typed
 
@@ -466,90 +446,15 @@ Generate 6 digests:"""
                 st.markdown(query)
 
             with st.chat_message("assistant"):
-                # FIX: follow-up detection was dropped in an earlier merge.
-                # Short queries like "explain simpler" or "tell me more" have
-                # no topical content of their own — re-retrieving on them
-                # blind pulls random unrelated papers. Reuse the previous
-                # turn's actual sources instead.
-                FOLLOWUP_PHRASES = [
-                    "explain", "simpler", "simple terms", "elaborate", "more detail",
-                    "tell me more", "go on", "continue", "what do you mean",
-                    "can you clarify", "rephrase", "in other words", "summarize that",
-                    "summarise that", "break it down", "dumb it down", "eli5"
-                ]
-                q_lower = query.lower().strip()
-                is_followup = (
-                    len(q_lower.split()) <= 8
-                    and q_lower.rstrip(".!?") in FOLLOWUP_PHRASES
-                    and len(st.session_state.messages) >= 2
+                rows, tier_used, recency = search_sources(
+                    retriever, query, top_k, st.session_state.messages[:-1],
+                    hybrid=bool(pending) or search_mode == "Papers on a topic",
                 )
-
-                recency = recent_request(query)
-                prev_chunks = None
-                if is_followup:
-                    for m in reversed(st.session_state.messages[:-1]):
-                        if m["role"] == "assistant" and m.get("sources"):
-                            prev_chunks = m["sources"]
-                            break
-
-                if is_followup and prev_chunks:
-                    chunks = prev_chunks
-                    top_score = chunks[0]["score"] if chunks else 0.0
-                    raw_sem_score = chunks[0].get("sem_score", 0.0) if chunks else 0.0
-                    tier_used = m.get("tier", "index")
-                else:
-                    chunks = recent_results(retriever, recency, top_k) if recency else retriever.retrieve(query, top_k=top_k)
-                    top_score = chunks[0]["score"] if chunks else 0.0
-                    raw_sem_score = chunks[0].get("sem_score", 0.0) if chunks else 0.0
-                    tier_used = "index"
-
-                # FIX: Tier 2 fallback only runs for fresh retrieval, never
-                # for a reused follow-up — otherwise live search would
-                # override the previous answer's sources we just restored.
-                if not recency and not (is_followup and prev_chunks):
-                    print(f"[Tier check] top_score={top_score:.3f} raw_sem={raw_sem_score:.3f}")
-                    if (top_score < 0.40 or raw_sem_score < 0.35) and not (chunks and chunks[0].get("title_match")):
-                        print(f"[Tier2] Triggering Semantic Scholar fallback for: {query}")
-                        try:
-                            from fetchers import fetch_semantic_scholar
-                            live = fetch_semantic_scholar(query, max_results=top_k)
-                            if live:
-                                vectors = retriever.model.encode([query] + [doc["text"] for doc in live], normalize_embeddings=True)
-                                for doc, vector in zip(live, vectors[1:]):
-                                    similarity = float(np.dot(vectors[0], vector))
-                                    doc["score"] = doc["sem_score"] = similarity
-                                chunks = sorted((doc for doc in live if doc["score"] >= 0.35), key=lambda doc: doc["score"], reverse=True)[:top_k]
-                                top_score = chunks[0]["score"] if chunks else 0.0
-                                raw_sem_score = top_score
-                                tier_used = "scholar"
-                                print(f"[Tier2] Got {len(live)} live results, top tier=scholar")
-                            else:
-                                chunks = []
-                                top_score = raw_sem_score = 0.0
-                        except Exception as e:
-                            chunks = []
-                            top_score = raw_sem_score = 0.0
-
-                if not chunks:
-                    tier_used = "none"
-
-                display_conf = top_score
+                chunks, context = excerpts(rows)
+                raw_sem_score = chunks[0]["sem_score"] if chunks else 0.0
+                display_conf = chunks[0]["score"] if chunks else 0.0
                 if raw_sem_score < 0.3:
                     display_conf = min(display_conf, 0.3)
-
-                selected = []
-                remaining = 3500
-                for item in chunks:
-                    allowance = min(remaining, max(200, 3200 // len(chunks)))
-                    if allowance <= 0:
-                        break
-                    selected.append(dict(item, text=item["text"][:allowance]))
-                    remaining -= allowance
-                chunks = selected
-                context = "\n\n".join([
-                    f"[{c.get('source','')} | {c.get('timestamp','')[:10]} | {c.get('authors','')}]\n{c['text']}"
-                    for c in chunks
-                ])
 
                 mode_inst = (
                     "Use simple analogies. No jargon without explanation. Be conversational."
@@ -578,7 +483,7 @@ Answer:"""})
 
                 placeholder = st.empty()
                 full_response = ""
-                if recency and not (is_followup and prev_chunks):
+                if recency:
                     topic, start, end = recency
                     lines = [f"Indexed papers for {topic or 'all topics'} ({start} to {end})"]
                     for doc in chunks:

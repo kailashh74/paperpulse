@@ -1,0 +1,1154 @@
+[
+  [
+    "2612.14896",
+    "DiscoAgent: LLM-Based Agents That Discover Context to Operationalize Theory in Trace-Based Learning Analytics",
+    "We find that DiscoAgent answers 92.6% of questions about learning contexts correctly.",
+    "DiscoAgent answers 92.6% of questions about learning contexts correctly."
+  ],
+  [
+    "2605.24666",
+    "Finding Koopman Invariant Subspaces via Personalized PageRank",
+    "We show that any sub-dictionary whose span is Koopman-invariant induces an exact zero block in the EDMD matrix, even for finite data.",
+    "Any sub-dictionary whose span is Koopman-invariant induces an exact zero block in the EDMD matrix, even for finite data."
+  ],
+  [
+    "2612.16831",
+    "Strategic Games and Algorithmic Secrecy",
+    "We show that the range of situations in which disclosure enables socially undesirable gaming is narrow.",
+    "The range of situations in which disclosure enables socially undesirable gaming is narrow."
+  ],
+  [
+    "2606.04143",
+    "Physics-Informed Machine Learning for Short-Term Flood Prediction",
+    "Experimental results show that the proposed physics-informed model outperforms a standard LSTM baseline in data-scarce settings, increasing the Nash-Sutcliffe Efficiency (NSE) from 0.20 to 0.23 when trained on only 5% of the available data.",
+    "The proposed physics-informed model outperforms a standard LSTM baseline in data-scarce settings, increasing the Nash-Sutcliffe Efficiency (NSE) from 0.20 to 0.23 when trained on only 5% of the available data."
+  ],
+  [
+    "2606.05846",
+    "Towards Truly Multilingual ASR: Generalizing Code-Switching ASR to Unseen Language Pairs",
+    "Our experiments show that merged bilingual CS-ASR models modestly generalize to unseen language pairs, suggesting limited transfer of bilingual CS capabilities across language pairs.",
+    "Merged bilingual CS-ASR models modestly generalize to unseen language pairs, suggesting limited transfer of bilingual CS capabilities across language pairs."
+  ],
+  [
+    "2612.13262",
+    "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
+    "We show that sycophancy across different settings remains a problem in frontier LLMs, and that models tend to be more sycophantic in non-English languages.",
+    "Sycophancy across different settings remains a problem in frontier LLMs, and that models tend to be more sycophantic in non-English languages."
+  ],
+  [
+    "2606.14560",
+    "Free Heavy-Tailed Lunch for Muon: A Theoretical Justification of Empirical Success",
+    "We show that certain non-Euclidean methods achieve optimal sample complexity under stronger stationarity measures, while Euclidean methods incur additional dimension-dependent costs.",
+    "Certain non-Euclidean methods achieve optimal sample complexity under stronger stationarity measures, while Euclidean methods incur additional dimension-dependent costs."
+  ],
+  [
+    "2606.18832",
+    "Target-confidence Recourse Using tSeTlin machines: TRUST",
+    "We show that counterfactuals satisfying the same rules can still differ substantially in reliability depending on how securely they satisfy those rules, revealing whether decisions are supported by robust or fragile clause activations.",
+    "Counterfactuals satisfying the same rules can still differ substantially in reliability depending on how securely they satisfy those rules, revealing whether decisions are supported by robust or fragile clause activations."
+  ],
+  [
+    "2606.05888",
+    "Retry Policy Gradients in Continuous Action Spaces",
+    "Our experiments show that ReMAC can promote higher policy entropy without entropy regularization and achieves performance comparable to SAC.",
+    "ReMAC can promote higher policy entropy without entropy regularization and achieves performance comparable to SAC."
+  ],
+  [
+    "2606.01985",
+    "MT-EditFlow: Reinforcement Learning for Multi-Turn Image Editing with Flow Matching",
+    "Our findings reveal that broadcasting the aggregated advantage across the entire editing trajectory effectively bridges the gap between local planning and global multi-turn task success.",
+    "Broadcasting the aggregated advantage across the entire editing trajectory effectively bridges the gap between local planning and global multi-turn task success."
+  ],
+  [
+    "2606.04413",
+    "(Mis)generalization of Helpful-only Fine-tuning",
+    "We find that some show emergent misalignment, others have residual refusal behaviors, and most show poor steerability, sycophancy, and incoherent character.",
+    "Some show emergent misalignment, others have residual refusal behaviors, and most show poor steerability, sycophancy, and incoherent character."
+  ],
+  [
+    "2606.18680",
+    "High-Degree-of-Freedom Lightweight Bioinspired Leg for Enhanced Mobility in Small Robots",
+    "Experimental results demonstrate that the proposed single-leg mechanism achieves excellent motion flexibility, highlighting its potential for micro bio-inspired robotics.",
+    "The proposed single-leg mechanism achieves excellent motion flexibility, highlighting its potential for micro bio-inspired robotics."
+  ],
+  [
+    "2606.18922",
+    "As Easy as Rocket Science: Assessing the Ability of Large Language Models to Interpret Negation in Figurative Language",
+    "We find that the combination of negation and figurativeness can present a particular challenge, and that performance overall and across different negation types is particularly dependent on the prompt style used.",
+    "The combination of negation and figurativeness can present a particular challenge, and that performance overall and across different negation types is particularly dependent on the prompt style used."
+  ],
+  [
+    "2606.05871",
+    "Compositional Boundaries for Density Fusion",
+    "We show that this obstruction is local to endpoint-to-candidate binary balancing, whereas global divergence barycenters retain additive-weight local limits.",
+    "This obstruction is local to endpoint-to-candidate binary balancing, whereas global divergence barycenters retain additive-weight local limits."
+  ],
+  [
+    "2606.01503",
+    "On the Limits of Token Reduction for Efficient Unified Vision Language Training",
+    "Our findings suggest that efficient unified modeling requires preserving shared cross-task structures, highlighting the need for synergy-aware acceleration strategies.",
+    "Efficient unified modeling requires preserving shared cross-task structures, highlighting the need for synergy-aware acceleration strategies."
+  ],
+  [
+    "2606.13071",
+    "\"Is This Not Enough?\": Asymmetries in Institutional Accountability and Collective Sensemaking in the Case of Canada's Algorithmic Visa Triage System",
+    "We show that while institutional artifacts emphasize transparency, procedural safeguards, and bounded impacts, applicants engage in collective sensemaking to interpret opaque decisions, often relying on peer knowledge amid uncertainty.",
+    "While institutional artifacts emphasize transparency, procedural safeguards, and bounded impacts, applicants engage in collective sensemaking to interpret opaque decisions, often relying on peer knowledge amid uncertainty."
+  ],
+  [
+    "2605.30205",
+    "LexPath: A domain-oriented multi-path framework for legal article retrieval",
+    "Experimental results demonstrate that \\textsc{LexPath} consistently outperforms lexical, dense, hybrid, and adaptive retrieval-augmented generation (RAG) baselines.",
+    "\\textsc{LexPath} consistently outperforms lexical, dense, hybrid, and adaptive retrieval-augmented generation (RAG) baselines."
+  ],
+  [
+    "2612.11027",
+    "When Does SGD Learn a Single Neuron beyond Gaussian Inputs?",
+    "We show that SGD still learns at the Gaussian rate when the target direction is spread across coordinates, and under symmetric distributions for every target with small $\\ell_4$ norm.",
+    "SGD still learns at the Gaussian rate when the target direction is spread across coordinates, and under symmetric distributions for every target with small $\\ell_4$ norm."
+  ],
+  [
+    "2612.15113",
+    "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+    "We find that agents can correctly recognize authorization policies, while leakage persists even when the correct decisions are explicitly provided during generation.",
+    "Agents can correctly recognize authorization policies, while leakage persists even when the correct decisions are explicitly provided during generation."
+  ],
+  [
+    "2606.06479",
+    "Pretraining Recurrent Networks without Recurrence",
+    "We find that SMT outperforms BPTT when pretraining various RNN architectures on tasks like language modeling and pixel sequence modeling.",
+    "SMT outperforms BPTT when pretraining various RNN architectures on tasks like language modeling and pixel sequence modeling."
+  ],
+  [
+    "2605.20122",
+    "Optimizing Computational-Statistical Runtime for Wasserstein Distance Estimation",
+    "We show that (especially under $α$-Hölder smooth distributions) this can compress the data without increasing asymptotic error, and also regularizes the structure which enables faster exact algorithms.",
+    "(especially under $α$-Hölder smooth distributions) this can compress the data without increasing asymptotic error, and also regularizes the structure which enables faster exact algorithms."
+  ],
+  [
+    "2606.14389",
+    "MooMIns -- Monocular 3D Reconstruction and Object Pose Estimation from Multiple Instances",
+    "We show that this implicit multi-view geometry can be exploited to simultaneously reconstruct the object in 3D and estimate the 6D pose of each visible object instance.",
+    "This implicit multi-view geometry can be exploited to simultaneously reconstruct the object in 3D and estimate the 6D pose of each visible object instance."
+  ],
+  [
+    "2606.18206",
+    "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers",
+    "We show that fixed-point halting allows FPRM to adapt its compute to task difficulty.",
+    "Fixed-point halting allows FPRM to adapt its compute to task difficulty."
+  ],
+  [
+    "2605.30468",
+    "Learning-Based Navigation for Indoor Mobile Robots",
+    "Experimental results show that the proposed method generates feasible global routes and reliable local motion commands for safe goal-directed navigation in the presence of obstacles.",
+    "The proposed method generates feasible global routes and reliable local motion commands for safe goal-directed navigation in the presence of obstacles."
+  ],
+  [
+    "2606.18785",
+    "Bayesian Anytime Pareto Set Identification for Multi-Objective Multi-Armed Bandits",
+    "We demonstrate that this metric effectively proxies true performance, yielding a robust methodology for monitoring learning progress in complex settings.",
+    "This metric effectively proxies true performance, yielding a robust methodology for monitoring learning progress in complex settings."
+  ],
+  [
+    "2605.27352",
+    "From Scores to Gibbs Correctors: Accelerating Uniform-Rate Discrete Diffusion Models",
+    "We show that GADD achieves an overall sampling complexity of $\\mathcal{O}(\\mathrm{polylog} (\\varepsilon^{-1}))$, yielding the first such rate for diffusion-based samplers for uniform-rate discrete diffusion models.",
+    "GADD achieves an overall sampling complexity of $\\mathcal{O}(\\mathrm{polylog} (\\varepsilon^{-1}))$, yielding the first such rate for diffusion-based samplers for uniform-rate discrete diffusion models."
+  ],
+  [
+    "2606.16941",
+    "A nonparametric two-sample test using a parametric integral probability metric",
+    "We show that the resulting test statistic, called PReLU-IPM, is nonparametric and establish theoretical guarantees for the associated two-sample testing procedure, PReLU-TST, including its consistency and asymptotical equivalence to nonparametric IPM-based tests under regularity conditions.",
+    "The resulting test statistic, called PReLU-IPM, is nonparametric and establish theoretical guarantees for the associated two-sample testing procedure, PReLU-TST, including its consistency and asymptotical equivalence to nonparametric IPM-based tests under regularity conditions."
+  ],
+  [
+    "2606.18000",
+    "A T-API-Compliant ReAct Agentic Loop for Optical Networks: Generic vs. Domain-Specific Tool Abstractions",
+    "We show that domain-specific composite tools achieve 90% oracle-validated correctness with threefold token savings compared to generic tools.",
+    "Domain-specific composite tools achieve 90% oracle-validated correctness with threefold token savings compared to generic tools."
+  ],
+  [
+    "2606.14673",
+    "Compressed Computation is (probably) not Computation in Superposition",
+    "We show that the model mixes inputs via its noisy residual stream, corresponding to an unintended mixing matrix in the labels.",
+    "The model mixes inputs via its noisy residual stream, corresponding to an unintended mixing matrix in the labels."
+  ],
+  [
+    "2612.11257",
+    "Support Vector Machines as Degenerate Fermi and Bose Systems: Exclusion, Residual Entropy and Condensation in Margin Classifiers",
+    "We show that the soft-margin support vector machine (SVM) is exactly the zero-temperature limit of a maximum-entropy allocation of support among training points, a self-consistent gas of fermions.",
+    "The soft-margin support vector machine (SVM) is exactly the zero-temperature limit of a maximum-entropy allocation of support among training points, a self-consistent gas of fermions."
+  ],
+  [
+    "2606.06211",
+    "FiLM-Based Speaker Conditioning of a SpeechLLM for Pathological Speech Recognition",
+    "Results show that speaker-conditioned ASR is competitive with established adaptation strategies while retaining performance on non-conditioned speech.",
+    "Speaker-conditioned ASR is competitive with established adaptation strategies while retaining performance on non-conditioned speech."
+  ],
+  [
+    "2606.18453",
+    "LLM Parameters for Math Across Languages: Shared or Separate?",
+    "We find that the extracted math-associated parameters exhibit partial cross-lingual overlap, with the strongest overlap concentrated in intermediate model layers.",
+    "The extracted math-associated parameters exhibit partial cross-lingual overlap, with the strongest overlap concentrated in intermediate model layers."
+  ],
+  [
+    "2605.31387",
+    "Multi-Turn Multi-Agent Dialogue for Collaborative Reconstruction Improves VLM Performance on Spatial Reasoning, But Only Barely",
+    "Results show that spatial reasoning over visual representations remains difficult for the evaluated VLMs.",
+    "Spatial reasoning over visual representations remains difficult for the evaluated VLMs."
+  ],
+  [
+    "2605.20716",
+    "Decision-Path Patterns as Tree Reliability Signals: Path-based Adaptive Weighting for Random Forest Classification",
+    "We show that this signal reflects the actual reliability of each tree's decision, and that using it yields a statistically significant accuracy improvement over RF on 36 binary classification benchmarks (Wilcoxon p < 0.0001).",
+    "This signal reflects the actual reliability of each tree's decision, and that using it yields a statistically significant accuracy improvement over RF on 36 binary classification benchmarks (Wilcoxon p < 0.0001)."
+  ],
+  [
+    "2606.06267",
+    "Many Circuits, One Mechanism: Input Variation and Evaluation Granularity in Circuit Discovery",
+    "Our results show that structural differences between circuits are not sufficient evidence for distinct mechanisms, and that exposing this requires edge-level evaluation and cross-condition transfer tests.",
+    "Structural differences between circuits are not sufficient evidence for distinct mechanisms, and that exposing this requires edge-level evaluation and cross-condition transfer tests."
+  ],
+  [
+    "2606.03603",
+    "World Models Meet Language Models: On the Complementarity of Concrete and Abstract Reasoning",
+    "Experimental results show that PF-OPSD outperforms baseline by 10.6% and 10.9% on VRQABench and OpenWorldQA, respectively, while increasing robustness to noisy or conflicting rollouts.",
+    "PF-OPSD outperforms baseline by 10.6% and 10.9% on VRQABench and OpenWorldQA, respectively, while increasing robustness to noisy or conflicting rollouts."
+  ],
+  [
+    "2606.03963",
+    "AgenticRL: Self-Refining Agentic Reinforcement Learning for Vision-Conditioned UAV Navigation",
+    "Experimental results show that the closed loop refinement process improves policy behavior compared with initial rewards by 71%.",
+    "The closed loop refinement process improves policy behavior compared with initial rewards by 71%."
+  ],
+  [
+    "2612.10866",
+    "Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction",
+    "We find that the codes preserve enough relevance information for candidate retrieval.",
+    "The codes preserve enough relevance information for candidate retrieval."
+  ],
+  [
+    "2606.04328",
+    "Generalizable Multi-Task Learning for Wireless Networks Using Prompt Decision Transformers",
+    "Experimental results demonstrate that PromptDT improves QoE by up to 49% in multi-task settings compared to baselines, with performance scaling positively alongside model capacity.",
+    "PromptDT improves QoE by up to 49% in multi-task settings compared to baselines, with performance scaling positively alongside model capacity."
+  ],
+  [
+    "2606.17056",
+    "The Value Axis: Language Models Encode Whether They're on the Right Track",
+    "We demonstrate that direct preference optimization (DPO) can increase the internal value of rewarded behaviors (e.g.",
+    "Direct preference optimization (DPO) can increase the internal value of rewarded behaviors (e.g."
+  ],
+  [
+    "2606.01964",
+    "Eyettention II: A Dual-Sequence Architecture for Modeling Fixation Location, Within-Word Landing Position, and Fixation Duration in Reading",
+    "We demonstrate that Eyettention II surpasses state-of-the-art models in scanpath prediction and mirrors human-like gaze behavior by capturing key psycholinguistic phenomena.",
+    "Eyettention II surpasses state-of-the-art models in scanpath prediction and mirrors human-like gaze behavior by capturing key psycholinguistic phenomena."
+  ],
+  [
+    "2606.04678",
+    "Test-Time Compute Scaling for ASR with Depth-Conditioned Looped Transformers",
+    "Our results show that test-time compute scaling can extend beyond autoregressive language-model reasoning to continuous non-autoregressive speech recognition.",
+    "Test-time compute scaling can extend beyond autoregressive language-model reasoning to continuous non-autoregressive speech recognition."
+  ],
+  [
+    "2606.02339",
+    "Entropy Minimization without Model Collapse: Mitigating Prediction Bias in Medical Imaging",
+    "We show that entropy minimization amplifies this prediction bias by tightening the existing clusters, reinforcing the incorrect groupings until all predictions collapse to a trivial solution.",
+    "Entropy minimization amplifies this prediction bias by tightening the existing clusters, reinforcing the incorrect groupings until all predictions collapse to a trivial solution."
+  ],
+  [
+    "2606.06464",
+    "Human Adults and LLMs as Scientists: Who Benefits from Active Exploration?",
+    "We show that active exploration substantially improves adults' conjunctive causal reasoning, although conjunctive rules still require more tests to infer than disjunctive rules.",
+    "Active exploration substantially improves adults' conjunctive causal reasoning, although conjunctive rules still require more tests to infer than disjunctive rules."
+  ],
+  [
+    "2606.14106",
+    "Naive Visual Memory is Not Enough: A Failure-Mode Study of GUI Agents",
+    "We find that prepending full-image memory has a divergent effect on the failure distribution: it reduces state-level failures but worsens action-level ones, and increases hidden operation blindness and grounding error.",
+    "Prepending full-image memory has a divergent effect on the failure distribution: it reduces state-level failures but worsens action-level ones, and increases hidden operation blindness and grounding error."
+  ],
+  [
+    "2606.03214",
+    "Effect of Demographic Bias on Skin Lesion Classification",
+    "We find that sex biases arise mainly from data imbalances, while age biases consistently favour younger groups regardless of distribution.",
+    "Sex biases arise mainly from data imbalances, while age biases consistently favour younger groups regardless of distribution."
+  ],
+  [
+    "2606.17999",
+    "VoidPadding: Let [VOID] Handle Padding in Masked Diffusion Language Models so that [EOS] Can Focus on Semantic Termination",
+    "We show that this dual role is a root cause of \\texttt{[EOS]} overflow under large-block decoding.",
+    "This dual role is a root cause of \\texttt{[EOS]} overflow under large-block decoding."
+  ],
+  [
+    "2606.02741",
+    "Greener Than Humans? Environmental Attitudes in Large Language Models",
+    "We find that many LLMs align more closely with environmentally progressive attitudes than the average survey respondent, exhibiting higher levels of environmental affect and cognition and recommending behaviours associated with substantial potential CO2 reductions.",
+    "Many LLMs align more closely with environmentally progressive attitudes than the average survey respondent, exhibiting higher levels of environmental affect and cognition and recommending behaviours associated with substantial potential CO2 reductions."
+  ],
+  [
+    "2612.14947",
+    "From Diagnosis to Repair: An Empirical Study of Weight-Space Programming",
+    "Our results demonstrate that LLMs can reverse parameter faults and construct effective repair strategies even without explicitly identifying the underlying cause of a deficiency.",
+    "LLMs can reverse parameter faults and construct effective repair strategies even without explicitly identifying the underlying cause of a deficiency."
+  ],
+  [
+    "2606.18884",
+    "Performance Gap Analysis between Latin and Arabic Scripts HTR",
+    "We show that annotation quality matters, as many datasets contain labeling errors.",
+    "Annotation quality matters, as many datasets contain labeling errors."
+  ],
+  [
+    "2606.05817",
+    "Consistency Training Along the Transformer Stack",
+    "Our results suggest that consistency training is a flexible and extensible framework for alignment, capable of unifying defenses against a broader class of model pathologies.",
+    "Consistency training is a flexible and extensible framework for alignment, capable of unifying defenses against a broader class of model pathologies."
+  ],
+  [
+    "2605.22073",
+    "Behavior-Guided Candidate Calibration for Multimodal Recommendation",
+    "We find that moderate cross-view agreement helps, while stronger agreement suppresses recommendation-specific variation.",
+    "Moderate cross-view agreement helps, while stronger agreement suppresses recommendation-specific variation."
+  ],
+  [
+    "2606.13940",
+    "Can Post-Training Turn LLMs into Good Medical Coders? An Empirical Study of Generative ICD Coding",
+    "Our results show that prompting-only evaluation substantially underestimates the potential of LLMs for ICD coding.",
+    "Prompting-only evaluation substantially underestimates the potential of LLMs for ICD coding."
+  ],
+  [
+    "2606.17820",
+    "Improving low-resource ASR using bilingual fine-tuning with language identification: a cross-linguistic evaluation",
+    "Our results show that bilingual fine-tuning can be beneficial when language identification accuracy is high, and that in cases where language identification performance is low, including the language identification token at inference helps to improve ASR performance.",
+    "Bilingual fine-tuning can be beneficial when language identification accuracy is high, and that in cases where language identification performance is low, including the language identification token at inference helps to improve ASR performance."
+  ],
+  [
+    "2612.17260",
+    "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+    "We show that asynchronous training can improve model quality with smaller update batches at the same concurrent batch size and token budget, despite stale gradients.",
+    "Asynchronous training can improve model quality with smaller update batches at the same concurrent batch size and token budget, despite stale gradients."
+  ],
+  [
+    "2612.16776",
+    "The Reset Trap in Reinforcement Learning for Predictive Maintenance",
+    "We show that standard deep reinforcement learning falls into a trap here.",
+    "Standard deep reinforcement learning falls into a trap here."
+  ],
+  [
+    "2605.18133",
+    "An Empirical Study of Privacy Leakage Chains via Prompt Injection in Black-Box Chatbot Environments",
+    "Our results suggest that prompt injection, jailbreak-style instruction steering, and web-tool invocation can be combined into a feasible privacy-leakage path in deployed chatbot agents.",
+    "Prompt injection, jailbreak-style instruction steering, and web-tool invocation can be combined into a feasible privacy-leakage path in deployed chatbot agents."
+  ],
+  [
+    "2612.15344",
+    "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
+    "We show that this composition defect is provably independent of one-step error and compounds under rollout, even when one-step predictions are accurate.",
+    "This composition defect is provably independent of one-step error and compounds under rollout, even when one-step predictions are accurate."
+  ],
+  [
+    "2605.20534",
+    "Axiomatizing Neural Networks via Pursuit of Subspaces",
+    "We show that this framework yields geometric explanations for fundamental questions in deep learning, including representation structure, architectural mechanisms, and generalization behavior, offering a principled step toward a coherent theoretical foundation.",
+    "This framework yields geometric explanations for fundamental questions in deep learning, including representation structure, architectural mechanisms, and generalization behavior, offering a principled step toward a coherent theoretical foundation."
+  ],
+  [
+    "2606.06197",
+    "Improving Answer Extraction in Context-based Question Answering Systems Using LLMs",
+    "Experimental results show that the fine-tuned Roberta-base model achieves the highest performance, attaining a ROUGE-L score of 86.84%, a BLEU score of 28.24%, and a BERTScore of 95.38%.",
+    "The fine-tuned Roberta-base model achieves the highest performance, attaining a ROUGE-L score of 86.84%, a BLEU score of 28.24%, and a BERTScore of 95.38%."
+  ],
+  [
+    "2606.06418",
+    "Double Preconditioning (DoPr): Optimization for Test-Time Performance, not Validation Loss",
+    "We show that the addition of AP yields a drop-in intervention for increasing downstream model performance across a range of TTF settings.",
+    "The addition of AP yields a drop-in intervention for increasing downstream model performance across a range of TTF settings."
+  ],
+  [
+    "2605.22968",
+    "Uncertainty-aware classification and triage of structural heart disease using electrocardiography and echocardiography metrics",
+    "We show that the Bayesian approach is comparable or better than frequentist methods in SHD classification, and that they have a more robust uncertainty quantification attached to them.",
+    "The Bayesian approach is comparable or better than frequentist methods in SHD classification, and that they have a more robust uncertainty quantification attached to them."
+  ],
+  [
+    "2606.18074",
+    "Tensor-based second-order causal discovery",
+    "We show that TSCD has identifiable causal order and parameters from a number of interventions that is logarithmic in the number of variables.",
+    "TSCD has identifiable causal order and parameters from a number of interventions that is logarithmic in the number of variables."
+  ],
+  [
+    "2606.01332",
+    "S2M-Trek: From Single to Multi-Sphere Transport via Per-Frame Deep Sets on a Wheel-Legged Robot",
+    "We show that this symmetry mismatch leads to a concrete failure mode in curriculum-based reinforcement learning.",
+    "This symmetry mismatch leads to a concrete failure mode in curriculum-based reinforcement learning."
+  ],
+  [
+    "2606.03782",
+    "Reasoning over Grammar: Can Synthetic Linguistic Reasoning Traces Enhance Low-Resource Machine Translation?",
+    "Our results show that linguistic reasoning traces are most effective as inference-time guidance: in ICL, reliable sentence-specific traces substantially improve translation performance across most models, languages, and metrics.",
+    "Linguistic reasoning traces are most effective as inference-time guidance: in ICL, reliable sentence-specific traces substantially improve translation performance across most models, languages, and metrics."
+  ],
+  [
+    "2606.05085",
+    "Automatic Generation of Titles for Research Papers Using Language Models",
+    "Our experiments show that fine-tuned PEGASUS-large outperforms other models, including fine-tuned LLaMA-3-8B and zero-shot GPT-3.5-turbo, across most metrics.",
+    "Fine-tuned PEGASUS-large outperforms other models, including fine-tuned LLaMA-3-8B and zero-shot GPT-3.5-turbo, across most metrics."
+  ],
+  [
+    "2612.15379",
+    "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+    "Our results demonstrate that FR-FP4 effectively mitigates the impact of hardware faults without compromising the efficiency gains of low-precision quantization.",
+    "FR-FP4 effectively mitigates the impact of hardware faults without compromising the efficiency gains of low-precision quantization."
+  ],
+  [
+    "2606.14350",
+    "Design Methodology and Performance Trade-offs Management for Distributed and Compound AI Systems",
+    "We show that model selection and parameter configuration jointly determine system performance, but the resulting design space grows combinatorially, as workflows compose more patterns and components.",
+    "Model selection and parameter configuration jointly determine system performance, but the resulting design space grows combinatorially, as workflows compose more patterns and components."
+  ],
+  [
+    "2606.12475",
+    "Learning to Assist: Collaborative VLAs for Implicit Human-Robot Collaboration",
+    "We find that this issue increases with longer execution horizons and occurs in real-world collaborative VLA systems, such as when a robot attempts to hand over a tool before the person is ready.",
+    "This issue increases with longer execution horizons and occurs in real-world collaborative VLA systems, such as when a robot attempts to hand over a tool before the person is ready."
+  ],
+  [
+    "2606.05421",
+    "ComplexityMT: Benchmarking the Interaction Between Text Complexity and Machine Translation",
+    "Our experiments show that higher CEFR levels make texts more difficult to translate, and that machine translation shifts the CEFR level of the target text compared to the original source, for most languages.",
+    "Higher CEFR levels make texts more difficult to translate, and that machine translation shifts the CEFR level of the target text compared to the original source, for most languages."
+  ],
+  [
+    "2606.17707",
+    "Do Generative Recommenders Deepen the Information Cocoon? A Closed-Loop Simulation with LLM-powered User Simulators",
+    "Experimental results show that generative recommenders are generally less prone to exposure-level cocoon formation than traditional baselines, preserving broader exposure diversity and slowing cross-user homogenization.",
+    "Generative recommenders are generally less prone to exposure-level cocoon formation than traditional baselines, preserving broader exposure diversity and slowing cross-user homogenization."
+  ],
+  [
+    "2606.18051",
+    "Compositional Skill Routing for LLM Agents: Decompose, Retrieve, and Compose",
+    "Our experiments reveal that task decomposition quality is the primary bottleneck: standard LLM decomposition reaches only 34.2% category recall at the step level.",
+    "Task decomposition quality is the primary bottleneck: standard LLM decomposition reaches only 34.2% category recall at the step level."
+  ],
+  [
+    "2612.13188",
+    "Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection",
+    "Our results show that the models are able to reliably detect explicit logical inconsistencies, but struggle with more subtle semantic, contextual, and methodological weaknesses.",
+    "The models are able to reliably detect explicit logical inconsistencies, but struggle with more subtle semantic, contextual, and methodological weaknesses."
+  ],
+  [
+    "2606.06368",
+    "Optimally taming biases in black-box models for efficient semiparametric estimation",
+    "We show that the standard DML rate is not optimal in the regime where the auxiliary function $\\mathbb{E}[T|X=x]$ cannot be consistently estimated.",
+    "The standard DML rate is not optimal in the regime where the auxiliary function $\\mathbb{E}[T|X=x]$ cannot be consistently estimated."
+  ],
+  [
+    "2606.18354",
+    "Structural MRI Synthesis for Alzheimer's Disease via Conditional Diffusion on Anatomical Masks",
+    "Experimental results demonstrate that segmentation models trained exclusively on synthetic data achieve comparable Dice scores (0.6532) to those trained on real data (0.6513), while exhibiting significantly enhanced recall.",
+    "Segmentation models trained exclusively on synthetic data achieve comparable Dice scores (0.6532) to those trained on real data (0.6513), while exhibiting significantly enhanced recall."
+  ],
+  [
+    "2612.14229",
+    "Agent Capability as a Resource: Feasibility-Oriented Neural Auction for Capability-aware Task Allocation in the Internet of Agents",
+    "Experimental results show that the proposed method reduces mean empirical regret by 97.9% with only a 2.0% revenue decrease, while outperforming all three baselines in downstream tasks.",
+    "The proposed method reduces mean empirical regret by 97.9% with only a 2.0% revenue decrease, while outperforming all three baselines in downstream tasks."
+  ],
+  [
+    "2612.15846",
+    "A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction",
+    "Our experiments reveal that transfer effectiveness depends strongly on the alignment between pretraining and downstream data distributions, as well as the downstream property, model architecture, adaptation strategy, and available training data.",
+    "Transfer effectiveness depends strongly on the alignment between pretraining and downstream data distributions, as well as the downstream property, model architecture, adaptation strategy, and available training data."
+  ],
+  [
+    "2605.15128",
+    "MemEye: A Visual-Centric Evaluation Framework for Multimodal Agent Memory",
+    "Our findings show that long-term multimodal memory depends on evidence routing, temporal tracking, and detail extraction.",
+    "Long-term multimodal memory depends on evidence routing, temporal tracking, and detail extraction."
+  ],
+  [
+    "2612.14328",
+    "Text-to-Image Faithfulness Metrics Track Intent, Not Realization",
+    "We show that three widely used metric families (Causal Relevance, cross-attention, VQAScore) agree with human judgment at high rates for the wrong reason: they behave like a predictor that ignores the image and relies on the prompt.",
+    "Three widely used metric families (Causal Relevance, cross-attention, VQAScore) agree with human judgment at high rates for the wrong reason: they behave like a predictor that ignores the image and relies on the prompt."
+  ],
+  [
+    "2606.19149",
+    "OpenAnt: LLM-Powered Vulnerability Discovery Through Code Decomposition, Adversarial Verification, and Dynamic Testing",
+    "Our results suggest that closed-loop vulnerability discovery pipelines, combining semantic reasoning with exploit validation, provide a practical path toward scalable automated security analysis.",
+    "Closed-loop vulnerability discovery pipelines, combining semantic reasoning with exploit validation, provide a practical path toward scalable automated security analysis."
+  ],
+  [
+    "2606.03493",
+    "Low-Frequency Shortcuts in Texture-Driven Visual Learning",
+    "We show that low-frequency shortcuts make the models highly vulnerable to OOD corruptions, leading up to 70% accuracy drop compared to the ID accuracy.",
+    "Low-frequency shortcuts make the models highly vulnerable to OOD corruptions, leading up to 70% accuracy drop compared to the ID accuracy."
+  ],
+  [
+    "2606.02022",
+    "Ranking vs. Assignment: The Metric Mismatch in Multi-View Object Association",
+    "We show that optimizing just a few post-processing parameters significantly boosts AP and FPR-95 without corresponding improvements in assignment-level metrics such as ACC and IPAA.",
+    "Optimizing just a few post-processing parameters significantly boosts AP and FPR-95 without corresponding improvements in assignment-level metrics such as ACC and IPAA."
+  ],
+  [
+    "2612.12575",
+    "LiTe: A Linear Probe Is Enough to Stop Latent Reasoning",
+    "We show that a linear probe on the latent thoughts of a frozen model is enough to decide when to stop.",
+    "A linear probe on the latent thoughts of a frozen model is enough to decide when to stop."
+  ],
+  [
+    "2606.05736",
+    "VTI-CoT: Visual-Textual Interleaved Chain of Thought for Video Reasoning",
+    "Experimental results demonstrate that VTI-CoT achieves state-of-the-art performance among models of the same parameter scale while significantly improving training efficiency.",
+    "VTI-CoT achieves state-of-the-art performance among models of the same parameter scale while significantly improving training efficiency."
+  ],
+  [
+    "2606.04735",
+    "Trace-Mediated Peak Bias: Bridging Temporal Credit Assignment and Cognitive Heuristics in Deep Reinforcement Learning",
+    "We show that TMPB emerges because traces amplify distal Temporal Difference errors into ``gradient shocks'' that fixed-step-size Stochastic Gradient Descent cannot normalize, leading to global overestimation.",
+    "TMPB emerges because traces amplify distal Temporal Difference errors into ``gradient shocks'' that fixed-step-size Stochastic Gradient Descent cannot normalize, leading to global overestimation."
+  ],
+  [
+    "2606.02971",
+    "EURO-5K: When Does Domain Pretraining Matter? Benchmarking Transformers for EU Reporting Obligation Extraction",
+    "Results show that fully fine-tuned generic and legal BERT models achieve similar performance (0.89 F1), while fine-tuned LLMs match encoder accuracy for sentence-level extraction.",
+    "Fully fine-tuned generic and legal BERT models achieve similar performance (0.89 F1), while fine-tuned LLMs match encoder accuracy for sentence-level extraction."
+  ],
+  [
+    "2606.06393",
+    "Proper Scoring Rules for Right-Censored Survival Data",
+    "We show that the marginalized score is proper under conditional independent censoring and strictly proper on the identifiable region.",
+    "The marginalized score is proper under conditional independent censoring and strictly proper on the identifiable region."
+  ],
+  [
+    "2606.06219",
+    "CLEAR: Cognition and Latent Evaluation for Adaptive Routing in End-to-End Autonomous Driving",
+    "Our results demonstrate that high-fidelity, multi-modal planning can be executed efficiently without dense geometric annotations or iterative sampling.",
+    "High-fidelity, multi-modal planning can be executed efficiently without dense geometric annotations or iterative sampling."
+  ],
+  [
+    "2606.05264",
+    "REGEN: Reference-Guided Synthetic Multivariate Time Series Generation for Forecasting",
+    "We show that ReGeN-generated data consistently substitutes for real sibling data with minimal forecasting degradation, and in strongly periodic domains such as traffic, can outperform the real source itself.",
+    "ReGeN-generated data consistently substitutes for real sibling data with minimal forecasting degradation, and in strongly periodic domains such as traffic, can outperform the real source itself."
+  ],
+  [
+    "2605.21402",
+    "Memorisation, convergence and generalisation in generative models",
+    "We find that these models memorise at small load, while convergence emerges continuously when the number of samples is linear in the input dimension.",
+    "These models memorise at small load, while convergence emerges continuously when the number of samples is linear in the input dimension."
+  ],
+  [
+    "2606.05248",
+    "Inverse Manipulation through Symbolic Planning and Residual Operator Learning",
+    "Our results show that predicate-derived residual control can turn an approximate symbolic inverse into a physically grounded inverse skill.",
+    "Predicate-derived residual control can turn an approximate symbolic inverse into a physically grounded inverse skill."
+  ],
+  [
+    "2605.27016",
+    "Evaluating the Relevance of Uncertainty Estimators for LLM Hallucination",
+    "We find that the association is highly variable and often weak, depending on the hallucination type and the LLM under evaluation.",
+    "The association is highly variable and often weak, depending on the hallucination type and the LLM under evaluation."
+  ],
+  [
+    "2605.28362",
+    "Accelerating Robot Path Planning via Connectivity-Preserving Region Proposal Network",
+    "Experimental results demonstrate that CPRPN reduces the candidate region size by over 60.13% compared to the MPT baseline and achieves deterministic low-latency planning (avg.",
+    "CPRPN reduces the candidate region size by over 60.13% compared to the MPT baseline and achieves deterministic low-latency planning (avg."
+  ],
+  [
+    "2606.10896",
+    "Flash-GMM: A Memory-Efficient Kernel for Scalable Soft Clustering",
+    "We show that soft GMM clustering is now a viable drop-in replacement for $k$-means, and that GMM responsibilities can be leveraged to assign border vectors to multiple clusters.",
+    "Soft GMM clustering is now a viable drop-in replacement for $k$-means, and that GMM responsibilities can be leveraged to assign border vectors to multiple clusters."
+  ],
+  [
+    "2612.15310",
+    "Activation Steering and the Dynamics of Language Model Sampling",
+    "We show that the ODE equilibria characterize the limiting token frequencies as the document length grows, and describe how these equilibria change with steering strength.",
+    "The ODE equilibria characterize the limiting token frequencies as the document length grows, and describe how these equilibria change with steering strength."
+  ],
+  [
+    "2606.16876",
+    "ExoTraj: A General Lower-limb Exoskeleton Assistance Policy for Complex Environments",
+    "Experimental results show that compared to traditional methods, ExoTraj reduces cross-subject prediction error by 14.0% during the online phase and maintains robustness against external noise.",
+    "Compared to traditional methods, ExoTraj reduces cross-subject prediction error by 14.0% during the online phase and maintains robustness against external noise."
+  ],
+  [
+    "2606.16952",
+    "Phantoms and Disclosures: a Causal Framework for Auditing Synthetic Data",
+    "We demonstrate that this framework effectively functions as a membership inference attack, providing empirical lower bounds on privacy leakage that are tighter than prior data-based auditing methods.",
+    "This framework effectively functions as a membership inference attack, providing empirical lower bounds on privacy leakage that are tighter than prior data-based auditing methods."
+  ],
+  [
+    "2606.17241",
+    "Beyond Benchmarks: Continuous Edge Inference for Fine-Grained Roadside Perception",
+    "Our findings show that deployment-aware evaluation and temporal inference stabilization are necessary components of continuously operating edge AI systems intended for real-world sensing deployments.",
+    "Deployment-aware evaluation and temporal inference stabilization are necessary components of continuously operating edge AI systems intended for real-world sensing deployments."
+  ],
+  [
+    "2606.19084",
+    "Optimal score function estimation via derivatives constraints",
+    "We show that constraining the hypothesis space to a Sobolev ball is sufficient to prevent overfitting and obtaining minimax estimation rates.",
+    "Constraining the hypothesis space to a Sobolev ball is sufficient to prevent overfitting and obtaining minimax estimation rates."
+  ],
+  [
+    "2605.01400",
+    "Investigating the Effects of Different Levels of User Control in an Interactive Educational Recommender System",
+    "Our results show that enabling users to build and refine their profile is sufficient to promote positive perceptions of the ERS, while additional control options mainly reinforce these impressions.",
+    "Enabling users to build and refine their profile is sufficient to promote positive perceptions of the ERS, while additional control options mainly reinforce these impressions."
+  ],
+  [
+    "2605.30790",
+    "On the impact of retrieved content representations in RAG Pipelines",
+    "We find that answer retention is the primary determinant of generator accuracy; notably, when retention is high, a representation's wording, structure, length, and query-dependence have limited effect.",
+    "Answer retention is the primary determinant of generator accuracy; notably, when retention is high, a representation's wording, structure, length, and query-dependence have limited effect."
+  ],
+  [
+    "2606.03376",
+    "P$^2$-DPO: Grounding Hallucination in Perceptual Processing via Calibration Direct Preference Optimization",
+    "Experimental results demonstrate that with a comparable amount of training data and cost, P$^2$-DPO outperforms strong baselines that rely on costly human feedback on benchmarks.",
+    "With a comparable amount of training data and cost, P$^2$-DPO outperforms strong baselines that rely on costly human feedback on benchmarks."
+  ],
+  [
+    "2606.15679",
+    "Stochastic trace estimation with tensor train random vectors",
+    "We show that the resulting estimator can achieve the desired $\\mathcal{O}(\\varepsilon^{-1})$ sample complexity under an additional spectral-tail condition.",
+    "The resulting estimator can achieve the desired $\\mathcal{O}(\\varepsilon^{-1})$ sample complexity under an additional spectral-tail condition."
+  ],
+  [
+    "2606.05956",
+    "Bidirectional Search for Longest Paths: Case for Front-to-Front Heuristics",
+    "We show that this adaptation can be successfully applied to maximization (MAX) problems while efficiently handling overlapping constraints.",
+    "This adaptation can be successfully applied to maximization (MAX) problems while efficiently handling overlapping constraints."
+  ],
+  [
+    "2606.18918",
+    "Some Complexity Results for Robustness Verification for Binarized Neural Networks",
+    "We show that BNN satisfiability is NP-complete via a reduction from Boolean satisfiability problem (SAT), and that uniform occlusion induces a piecewise-constant structure in the network output, enabling a polynomial-time robustness-checking algorithm.",
+    "BNN satisfiability is NP-complete via a reduction from Boolean satisfiability problem (SAT), and that uniform occlusion induces a piecewise-constant structure in the network output, enabling a polynomial-time robustness-checking algorithm."
+  ],
+  [
+    "2605.06305",
+    "Addressing Labelled Data Scarcity: Taxonomy-Agnostic Annotation of PII Values in HTTP Traffic using LLMs",
+    "Results show that the pipeline accurately detects PII types and extracts corresponding values for concrete PII taxonomies.",
+    "The pipeline accurately detects PII types and extracts corresponding values for concrete PII taxonomies."
+  ],
+  [
+    "2606.06177",
+    "Ouvia: A User-centered Framework for Measuring Usability of Speech Translation in Real-World Communication Scenarios",
+    "We find that modern ST serves people only to a limited extent -- only around half of interactions are rated as usable -- with significant gaps in reported usability across demographic groups.",
+    "Modern ST serves people only to a limited extent -- only around half of interactions are rated as usable -- with significant gaps in reported usability across demographic groups."
+  ],
+  [
+    "2606.05733",
+    "Zero-Copy Semantic Contagion: An In-Memory Streaming Architecture for Evolving Attention Graphs",
+    "We show that on the ingestion side, a zero-copy Rust edge parses news records in $\\sim$100 ns and scans the target equity universe in $\\sim$1.2 $μ$s.",
+    "On the ingestion side, a zero-copy Rust edge parses news records in $\\sim$100 ns and scans the target equity universe in $\\sim$1.2 $μ$s."
+  ],
+  [
+    "2606.17468",
+    "RSRank: Learning Relevance from Representational Shifts",
+    "We observe that the alignment between (a) RS induced by a candidate document and (b) RS induced by an oracle document-set provides a robust indicator of relevance.",
+    "The alignment between (a) RS induced by a candidate document and (b) RS induced by an oracle document-set provides a robust indicator of relevance."
+  ],
+  [
+    "2612.16402",
+    "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+    "Experimental results show that QGAO enables efficient and QoS-aware KV-cache-based collaborative inference, consistently outperforming low-complexity baselines and matching exhaustive enumeration with substantially lower computational cost.",
+    "QGAO enables efficient and QoS-aware KV-cache-based collaborative inference, consistently outperforming low-complexity baselines and matching exhaustive enumeration with substantially lower computational cost."
+  ],
+  [
+    "2606.15691",
+    "Can Causal Models Enhance Robot Navigation? Online Causal Adaptation for Real-Robot Navigation",
+    "We show that the predicted competence correlates positively with path efficiency, and negatively with path irregularities (suboptimal behaviour).",
+    "The predicted competence correlates positively with path efficiency, and negatively with path irregularities (suboptimal behaviour)."
+  ],
+  [
+    "2612.15816",
+    "Does machine learning on Raman spectra still need preprocessing? A benchmark from chemometrics to tabular foundation models",
+    "Our results show that the model affects the error more than the recipe: even with its recipe chosen per task, no other model beats the TFMs on raw spectra.",
+    "The model affects the error more than the recipe: even with its recipe chosen per task, no other model beats the TFMs on raw spectra."
+  ],
+  [
+    "2606.03021",
+    "Hint-Guided Diversified Policy Optimization for LLM Reasoning",
+    "Experimental results show that HDPO effectively boosts LLM reasoning and enhances the diversity of candidate solutions as well as the LLM's ability to identify reliable solutions.",
+    "HDPO effectively boosts LLM reasoning and enhances the diversity of candidate solutions as well as the LLM's ability to identify reliable solutions."
+  ],
+  [
+    "2606.04272",
+    "RL Excursions during Pre-Training: Re-examining Policy Optimization for LLM training",
+    "We find that RL is effective very early, and often matches the full SFT$\\to$RL pipeline early as well.",
+    "RL is effective very early, and often matches the full SFT$\\to$RL pipeline early as well."
+  ],
+  [
+    "2606.06370",
+    "Ensuring Interaction Safety in Multitask Exoskeleton Control: A Simulation-Trained Variable Impedance Framework",
+    "Experimental results indicate that the proposed framework reduces metabolic cost in real-world scenarios com pared with standard baseline methods.",
+    "The proposed framework reduces metabolic cost in real-world scenarios com pared with standard baseline methods."
+  ],
+  [
+    "2606.05702",
+    "Seeing Time: Benchmarking Chronological Reasoning and Shortcut Biases in Vision-Language Models",
+    "Our results reveal that while VLMs show promise, they frequently exploit superficial cues like grayscale versus color filters to bypass authentic chronological reasoning.",
+    "While VLMs show promise, they frequently exploit superficial cues like grayscale versus color filters to bypass authentic chronological reasoning."
+  ],
+  [
+    "2606.14172",
+    "Context-aware Modality-Topology Co-Alignment for Multimodal Attributed Graphs",
+    "Results show that CoMAG achieves the best reported performance, demonstrating that task-adaptive reliable contexts and modality-preserving alignment improve structural prediction, cross-modal matching, and graph-conditioned generation while retaining sparse edge-linear complexity.",
+    "CoMAG achieves the best reported performance, demonstrating that task-adaptive reliable contexts and modality-preserving alignment improve structural prediction, cross-modal matching, and graph-conditioned generation while retaining sparse edge-linear complexity."
+  ],
+  [
+    "2606.03871",
+    "Visual Instruction Tuning Aligns Modalities through Abstraction",
+    "Our results suggest that multimodal integration is a localized phenomenon driven by the repurposing of the internal abstraction engine of the LLM.",
+    "Multimodal integration is a localized phenomenon driven by the repurposing of the internal abstraction engine of the LLM."
+  ],
+  [
+    "2612.14188",
+    "When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models",
+    "Our results show that compositional reasoning can be effectively enhanced using an extremely small-scale dataset.",
+    "Compositional reasoning can be effectively enhanced using an extremely small-scale dataset."
+  ],
+  [
+    "2606.06397",
+    "The Post-GCN Decade Revisited: Curvature-Stratified Evaluation of Relational Learning",
+    "We show that this assumption introduces systematic bias: it obscures geometry-dependent performance variations and can lead to misleading conclusions about model generalization.",
+    "This assumption introduces systematic bias: it obscures geometry-dependent performance variations and can lead to misleading conclusions about model generalization."
+  ],
+  [
+    "2606.04342",
+    "Expectations vs. Realities: The Cost of MSE-Optimal Forecasting Under Conditional Uncertainty",
+    "We show that this can be misleading under conditional uncertainty, where the conditional expectation becomes unrepresentative of typical realized values at longer horizons.",
+    "This can be misleading under conditional uncertainty, where the conditional expectation becomes unrepresentative of typical realized values at longer horizons."
+  ],
+  [
+    "2605.17442",
+    "Beyond Catalogue Counts: the Dataset Visibility Asymmetry in Low-Resource Multilingual NLP",
+    "Our findings suggest that multilingual data scarcity should be understood not only as a production problem, but also as a question of documentation, discoverability, and long-term accessibility.",
+    "Multilingual data scarcity should be understood not only as a production problem, but also as a question of documentation, discoverability, and long-term accessibility."
+  ],
+  [
+    "2606.04457",
+    "Imagine Before You Draw: Visual Prompt Engineering for Image Generation",
+    "Results show that VPE can accelerate convergence, raise quality ceilings, and through internal integration, achieve substantially better editing preservation (PSNR: 26.76 vs.",
+    "VPE can accelerate convergence, raise quality ceilings, and through internal integration, achieve substantially better editing preservation (PSNR: 26.76 vs."
+  ],
+  [
+    "2612.13857",
+    "EgoExoWM: Agent-Environment Factorization for World Models",
+    "We show that this reduces the complexity of the dynamics the overall model must learn, so it needs significantly fewer parameters.",
+    "This reduces the complexity of the dynamics the overall model must learn, so it needs significantly fewer parameters."
+  ],
+  [
+    "2606.13032",
+    "GeoCFNet: Geometry-Aware Confidence Field Network for Robot-Assisted Endoscopic Submucosal Dissection",
+    "Experimental results show that GeoCFNet achieves RMSE 0.0480, PSNR 27.1995, SSIM 0.3397, and CC 0.2466, indicating accurate and geometrically stable confidence field estimation for robot-assisted ESD guidance.",
+    "GeoCFNet achieves RMSE 0.0480, PSNR 27.1995, SSIM 0.3397, and CC 0.2466, indicating accurate and geometrically stable confidence field estimation for robot-assisted ESD guidance."
+  ],
+  [
+    "2605.10109",
+    "NumColBERT: Non-Intrusive Numeracy Injection for Late-Interaction Retrieval Models",
+    "Experimental results show that NumColBERT substantially outperforms standard fine-tuning baselines and achieves accuracy comparable to or better than prior approaches relying on separate textual and numerical scoring.",
+    "NumColBERT substantially outperforms standard fine-tuning baselines and achieves accuracy comparable to or better than prior approaches relying on separate textual and numerical scoring."
+  ],
+  [
+    "2606.17185",
+    "Finsler Geometry, Graph Neural Networks, and You",
+    "We show that Finslerian graph neural networks recover the geometry underlying nonlinear diffusion equations in practice.",
+    "Finslerian graph neural networks recover the geometry underlying nonlinear diffusion equations in practice."
+  ],
+  [
+    "2612.08653",
+    "Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation",
+    "We show that direct auxiliary ranking losses and unrestricted semantic residuals often improve one frequency region while damaging another, because they alter a base ranker that is already well calibrated for many users.",
+    "Direct auxiliary ranking losses and unrestricted semantic residuals often improve one frequency region while damaging another, because they alter a base ranker that is already well calibrated for many users."
+  ],
+  [
+    "2606.13194",
+    "WHAR Arena: Benchmarking the State of the Art in Efficient Wearable Human Activity Recognition",
+    "Our results reveal that the WHAR state of the art is distributed rather than dominated by a single architecture.",
+    "The WHAR state of the art is distributed rather than dominated by a single architecture."
+  ],
+  [
+    "2606.00125",
+    "Multimodal Music Recommendation System using LLMs",
+    "Our experiments show that integrating content-based features improves over ID-only baselines up to 95% in terms of Recall and 79% in terms of NDCG.",
+    "Integrating content-based features improves over ID-only baselines up to 95% in terms of Recall and 79% in terms of NDCG."
+  ],
+  [
+    "2606.06271",
+    "FOXGLOVE: Understanding Goal-Oriented and Anchored Writing Feedback from Experts and LLMs on Argumentative Essays",
+    "We find that instructors and LLMs distribute feedback similarly across goals and essay positions, yet instructors and models diverge on the specific sentences on which to provide feedback.",
+    "Instructors and LLMs distribute feedback similarly across goals and essay positions, yet instructors and models diverge on the specific sentences on which to provide feedback."
+  ],
+  [
+    "2606.18872",
+    "Bridging Single Distortion Artifacts and Mmultifactorial Clinical Quality: Few-shot Biparametric MRI Quality Assessment via Distortion-trained Prototypical Networks",
+    "We demonstrate that a model meta-trained solely on comparatively objective, readily obtainable distortion labels can effectively adapt to predicting complex, multi-factorial clinical quality scores such as PI-QUAL using only five representative samples.",
+    "A model meta-trained solely on comparatively objective, readily obtainable distortion labels can effectively adapt to predicting complex, multi-factorial clinical quality scores such as PI-QUAL using only five representative samples."
+  ],
+  [
+    "2606.11057",
+    "Flexible Kernels for Protein Property Prediction",
+    "We demonstrate that these structure-conditioned kernels are well suited to multi-task learning across multiple protein property landscapes and can decisively outperform local supervised learning methods.",
+    "These structure-conditioned kernels are well suited to multi-task learning across multiple protein property landscapes and can decisively outperform local supervised learning methods."
+  ],
+  [
+    "2605.02392",
+    "Is It Novel and Why? Fine-Grained Patent Novelty Prediction Based on Passage Retrieval",
+    "Our experiments demonstrate that these workflows outperform embedding-based baselines on passage retrieval and novel feature identification.",
+    "These workflows outperform embedding-based baselines on passage retrieval and novel feature identification."
+  ],
+  [
+    "2612.17093",
+    "Cost-Aware Distributionally Robust Optimization",
+    "We show that the worst-case expectation reduces exactly to a weighted sum of worst-case losses over nested sublevel sets of a reference loss and provide exact reformulations for common convex special cases.",
+    "The worst-case expectation reduces exactly to a weighted sum of worst-case losses over nested sublevel sets of a reference loss and provide exact reformulations for common convex special cases."
+  ],
+  [
+    "2606.03132",
+    "DMT-CBT: Longitudinal Therapeutic State Modeling for CBT Counseling",
+    "Experimental results show that DMT-CBT improves counseling fidelity and therapeutic alliance, produces more favorable longitudinal affective trajectories, and preserves therapeutic states more faithfully than post-hoc extraction approaches.",
+    "DMT-CBT improves counseling fidelity and therapeutic alliance, produces more favorable longitudinal affective trajectories, and preserves therapeutic states more faithfully than post-hoc extraction approaches."
+  ],
+  [
+    "2606.18479",
+    "The Illusion of Improvement: Reject Inference Strategies in Credit Scoring",
+    "We show that accuracy and rejection quality give opposite recommendations on whether to explore: accuracy favors no exploration, while rejection quality improves with it, confirming that standard evaluation metrics are misleading under selection bias.",
+    "Accuracy and rejection quality give opposite recommendations on whether to explore: accuracy favors no exploration, while rejection quality improves with it, confirming that standard evaluation metrics are misleading under selection bias."
+  ],
+  [
+    "2605.11017",
+    "Simpson's Paradox in Behavioral Curves: How Aggregation Distorts Parametric Models of User Dynamics",
+    "We show that aggregation introduces a systematic distortion: Simpson's paradox in behavioral curves.",
+    "Aggregation introduces a systematic distortion: Simpson's paradox in behavioral curves."
+  ],
+  [
+    "2606.04867",
+    "AICompanionBench: Benchmarking LLMs-as-Judges for AI Companion Safety",
+    "Our findings suggest that while current LLMs can effectively detect explicit harmful content, they remain limited in identifying implicit unsafe interactions.",
+    "While current LLMs can effectively detect explicit harmful content, they remain limited in identifying implicit unsafe interactions."
+  ],
+  [
+    "2606.17474",
+    "AIPatient Arena: EHR-grounded evaluation of large language models in end-to-end clinical consultation workflows",
+    "We observe that LLMs performed well in medical interview questioning skills (QS; mean scores, 4.43-4.99/5), ethical and professional conduct (ET; 4.38-4.93/5), and clarity and transparency of clinical explanations (EX; 3.80-4.72/5).",
+    "LLMs performed well in medical interview questioning skills (QS; mean scores, 4.43-4.99/5), ethical and professional conduct (ET; 4.38-4.93/5), and clarity and transparency of clinical explanations (EX; 3.80-4.72/5)."
+  ],
+  [
+    "2606.17296",
+    "Pareto LoRA: Mitigating Modality Imbalance in Unified Multimodal Models via Pareto-Optimal Gradient Integration",
+    "We show that vision modality performance degrades substantially more than text modality performance when compared to unimodal counterparts, and that modality-specific gradients can differ by orders of magnitude across various tasks and layers.",
+    "Vision modality performance degrades substantially more than text modality performance when compared to unimodal counterparts, and that modality-specific gradients can differ by orders of magnitude across various tasks and layers."
+  ],
+  [
+    "2606.00383",
+    "Behavior Cloning of MPC for 3-DOF Robotic Manipulators",
+    "Our results demonstrate that Behavior Cloning can effectively reduce the computational burden of MPC policies for 3-DOF robotic manipulators, achieving a 3x reduction in inference latency with a 84.98% success rate under relaxed tolerances.",
+    "Behavior Cloning can effectively reduce the computational burden of MPC policies for 3-DOF robotic manipulators, achieving a 3x reduction in inference latency with a 84.98% success rate under relaxed tolerances."
+  ],
+  [
+    "2606.03111",
+    "Inverting the Generation Process of Denoising Diffusion Implicit Models: Empirical Evaluation and a Novel Method",
+    "Our results reveal that while existing methods perform reasonably well in reconstruction, they consistently fail to accurately predict the initial latent variables, resulting in poor performance on the self-interpolation test.",
+    "While existing methods perform reasonably well in reconstruction, they consistently fail to accurately predict the initial latent variables, resulting in poor performance on the self-interpolation test."
+  ],
+  [
+    "2606.04432",
+    "DSA: Dynamic Step Allocation for Fast Autoregressive Video Generation",
+    "Our results demonstrate that confidence-guided adaptive sampling provides an effective and practical path toward interactive video generation.",
+    "Confidence-guided adaptive sampling provides an effective and practical path toward interactive video generation."
+  ],
+  [
+    "2605.31486",
+    "Learning Controlled Separation of Small Objects Between Two Fingers with a Tactile Skin",
+    "We show that the task can be performed purely tactile (no vision) using a spatially-resolved tactile skin on a fingertip.",
+    "The task can be performed purely tactile (no vision) using a spatially-resolved tactile skin on a fingertip."
+  ],
+  [
+    "2612.17230",
+    "Weight Space Misfolding",
+    "We find that while targeted disruption is possible, the limitations in reliability and functional preservation are significant.",
+    "While targeted disruption is possible, the limitations in reliability and functional preservation are significant."
+  ],
+  [
+    "2606.11350",
+    "When More Documents Hurt RAG: Mitigating Vector Search Dilution with Domain-Scoped, Model-Agnostic Retrieval",
+    "Our results indicate that domain scoping using organizational metadata is the key fix, significantly improving P@10 from 0.77 to 0.86 ($p < 0.05$).",
+    "Domain scoping using organizational metadata is the key fix, significantly improving P@10 from 0.77 to 0.86 ($p < 0.05$)."
+  ],
+  [
+    "2605.19758",
+    "CogScale: Scalable Benchmark for Sequence Processing",
+    "Our results show that while classical RNNs and Echo State Networks excel at basic retention within strict parameter budgets, only attention mechanisms and modern state-space models consistently maintain high performance as reasoning complexity and task difficulty scale.",
+    "While classical RNNs and Echo State Networks excel at basic retention within strict parameter budgets, only attention mechanisms and modern state-space models consistently maintain high performance as reasoning complexity and task difficulty scale."
+  ],
+  [
+    "2612.10320",
+    "Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents",
+    "We show that these transformations offer complementary benefits: each improves some queries while degrading others, and no single transformation consistently dominates.",
+    "These transformations offer complementary benefits: each improves some queries while degrading others, and no single transformation consistently dominates."
+  ],
+  [
+    "2606.18168",
+    "All Smoke, No Alarm: Oracle Signals in Agent-Authored Test Code",
+    "Our findings suggest that test file counts substantially overestimate verification strength and that practitioners can adopt oracle-aware quality checks to more accurately evaluate agent-authored contributions.",
+    "Test file counts substantially overestimate verification strength and that practitioners can adopt oracle-aware quality checks to more accurately evaluate agent-authored contributions."
+  ],
+  [
+    "2612.14184",
+    "PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars",
+    "We find that the deformation field used for animation already encodes local geometric cues about how Gaussian support should rotate, contract, and remain oriented.",
+    "The deformation field used for animation already encodes local geometric cues about how Gaussian support should rotate, contract, and remain oriented."
+  ],
+  [
+    "2606.03374",
+    "eMEM: A Hybrid Spatio-Temporal Memory System For Embodied Agents",
+    "We show that a pure RAG baseline (the flat_rag ablation) loses 30 pt on context dependent retrieval and 29 pt on DRM lure rejection, isolating the contribution of multi-layer storage and consolidation respectively.",
+    "A pure RAG baseline (the flat_rag ablation) loses 30 pt on context dependent retrieval and 29 pt on DRM lure rejection, isolating the contribution of multi-layer storage and consolidation respectively."
+  ],
+  [
+    "2605.27724",
+    "HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning",
+    "We show that whole-body visuomotor policies co-trained with data generated by HumanoidMimicGen outperform those trained only on real-world data by 20%.",
+    "Whole-body visuomotor policies co-trained with data generated by HumanoidMimicGen outperform those trained only on real-world data by 20%."
+  ],
+  [
+    "2606.14674",
+    "AgentSpec: Understanding Embodied Agent Scaffolds Through Controlled Composition",
+    "Our results show that agent performance is governed by scaffold compatibility and interaction effects rather than isolated module strength.",
+    "Agent performance is governed by scaffold compatibility and interaction effects rather than isolated module strength."
+  ],
+  [
+    "2606.04402",
+    "Not All Errors Are Equal: Consequence-Aware Reasoning Compute Allocation",
+    "Our results reveal that consequence and difficulty are approximately orthogonal under various annotations, and that current thinking models do not allocate compute sufficiently according to consequence.",
+    "Consequence and difficulty are approximately orthogonal under various annotations, and that current thinking models do not allocate compute sufficiently according to consequence."
+  ],
+  [
+    "2612.12195",
+    "Label-Free Crosslingual Alignment for Visual Question Answering",
+    "We find that these disparities are largely predicted by differences in hidden-state representations of image tokens when conditioned on a prompt in a particular language.",
+    "These disparities are largely predicted by differences in hidden-state representations of image tokens when conditioned on a prompt in a particular language."
+  ],
+  [
+    "2612.12799",
+    "Time reversal of Volterra generative diffusion models",
+    "We show that any (unconditional) Volterra diffusion model in continuous time is completely described by a standard diffusion model with time transformation and memory integration.",
+    "Any (unconditional) Volterra diffusion model in continuous time is completely described by a standard diffusion model with time transformation and memory integration."
+  ],
+  [
+    "2606.05776",
+    "An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks",
+    "Experimental results demonstrate that the model effectively detects multiple attack categories while maintaining stable training and validation performance.",
+    "The model effectively detects multiple attack categories while maintaining stable training and validation performance."
+  ],
+  [
+    "2606.17482",
+    "SPHINX: First Explain, Then Explore",
+    "We demonstrate that SPHINX can highlight an interpretable account of policy failures while other adversarial scene generation cannot.",
+    "SPHINX can highlight an interpretable account of policy failures while other adversarial scene generation cannot."
+  ],
+  [
+    "2606.12070",
+    "Fibration Trees: A Unified Approach to Multi-Robot Motion Planning",
+    "Our results indicate that Fibration-RRT efficiently solves high-dimensional problems by exploiting user-defined fibration trees, thereby establishing fibration trees as a powerful, unified framework for multi-robot motion planning.",
+    "Fibration-RRT efficiently solves high-dimensional problems by exploiting user-defined fibration trees, thereby establishing fibration trees as a powerful, unified framework for multi-robot motion planning."
+  ],
+  [
+    "2605.25383",
+    "Learning manifold diffusion semigroups from graph transition matrices",
+    "We show that the manifold heat semigroup $Q_t = e^{tΔ}$ can be approximated directly by iterating the graph transition matrix $P$, under only low regularity assumptions on the test function $f$, including the case $f \\in L^\\infty$.",
+    "The manifold heat semigroup $Q_t = e^{tΔ}$ can be approximated directly by iterating the graph transition matrix $P$, under only low regularity assumptions on the test function $f$, including the case $f \\in L^\\infty$."
+  ],
+  [
+    "2606.05070",
+    "RIDE: An Open Dataset and Benchmark for Train Delay Prediction",
+    "We show that learning-based methods clearly outperform non-learning models, with graph neural networks achieving the best mean performance, while the strongest learning-based models remain relatively close to one another.",
+    "Learning-based methods clearly outperform non-learning models, with graph neural networks achieving the best mean performance, while the strongest learning-based models remain relatively close to one another."
+  ],
+  [
+    "2606.04596",
+    "A Systematic Evaluation of Positional Bias in Multi-Video Summarization with MLLMs",
+    "Our results show that positional effects are domain- and model-dependent: signed directional bias can be small even when middle positions underperform, and increasing visual or generation budget does not uniformly remove the imbalance.",
+    "Positional effects are domain- and model-dependent: signed directional bias can be small even when middle positions underperform, and increasing visual or generation budget does not uniformly remove the imbalance."
+  ],
+  [
+    "2606.03553",
+    "A Robust Optimization Approach to Sparse Principal Component Analysis",
+    "We show that this formulation admits a closed-form reduction, leading to a practical iterative algorithm that alternates between adversarial linear regression-style updates for the sparse encoder and orthogonal updates for the decoder.",
+    "This formulation admits a closed-form reduction, leading to a practical iterative algorithm that alternates between adversarial linear regression-style updates for the sparse encoder and orthogonal updates for the decoder."
+  ],
+  [
+    "2606.01981",
+    "Generalization Limits in Vehicle Re-Identification",
+    "Our findings reveal that most state-of-the-art methods struggle with unseen vehicle types, and that their robustness to viewpoint changes and attention to detail are limited to vehicle types seen during training.",
+    "Most state-of-the-art methods struggle with unseen vehicle types, and that their robustness to viewpoint changes and attention to detail are limited to vehicle types seen during training."
+  ],
+  [
+    "2606.14701",
+    "RATS! Patches Talk Through Registers: Emergent Parts in Register Attention Transformers",
+    "Our results suggest that RATS may provide a useful architectural prior for structured and interpretable visual representation learning.",
+    "RATS may provide a useful architectural prior for structured and interpretable visual representation learning."
+  ],
+  [
+    "2606.06323",
+    "VOLT: Vision and Language Trajectory Segmentation for Faster-than-Demonstration Policies",
+    "Our experiments show that the most effective strategy is to downsample recorded demonstrations and train the robot's policy on this accelerated data.",
+    "The most effective strategy is to downsample recorded demonstrations and train the robot's policy on this accelerated data."
+  ],
+  [
+    "2606.18431",
+    "Beyond Prediction: Tail-Aware Scheduling for LLM Inference",
+    "We show that these prediction-driven policies can be fragile under distribution shifts, bursty arrivals, and GPU memory pressure, while offering limited control over the tail latency (P90-P99) that dominates user experience, even with perfect decode-length knowledge.",
+    "These prediction-driven policies can be fragile under distribution shifts, bursty arrivals, and GPU memory pressure, while offering limited control over the tail latency (P90-P99) that dominates user experience, even with perfect decode-length knowledge."
+  ],
+  [
+    "2606.04210",
+    "Representation Matters in Randomized Smoothing for Audio Classification",
+    "We show that direct RS is therefore under-specified unless the certified object and preprocessing policy are explicit.",
+    "Direct RS is therefore under-specified unless the certified object and preprocessing policy are explicit."
+  ],
+  [
+    "2612.13386",
+    "Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs",
+    "We show that down to 75% of retained experts, the models degrade gracefully, but overall retention collapses sharply at low k and widens a structural multilingual gap: low-resource languages degrade much faster than high-resource ones.",
+    "Down to 75% of retained experts, the models degrade gracefully, but overall retention collapses sharply at low k and widens a structural multilingual gap: low-resource languages degrade much faster than high-resource ones."
+  ],
+  [
+    "2606.14695",
+    "Persona-Pruner: Sculpting Lightweight Models for Role-Playing",
+    "We observe that naively pruning LMs often severely degrades the role-playing performance for a specific persona; it does not distinguish between redundant knowledge and essential character traits.",
+    "Naively pruning LMs often severely degrades the role-playing performance for a specific persona; it does not distinguish between redundant knowledge and essential character traits."
+  ],
+  [
+    "2606.05391",
+    "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+    "We show that oversight work is not only reactive and retrospective, as portrayed in existing research, but also preventative and proactive.",
+    "Oversight work is not only reactive and retrospective, as portrayed in existing research, but also preventative and proactive."
+  ],
+  [
+    "2606.18750",
+    "Ensuring Trustworthy Online A/B Testing: Addressing Five Key Questions on CUPED",
+    "Our findings reveal that in these settings, naive reliance on standard variance estimators can lead to severely misleading inferences.",
+    "In these settings, naive reliance on standard variance estimators can lead to severely misleading inferences."
+  ],
+  [
+    "2612.14899",
+    "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies",
+    "Results show that MT-RWM achieves the lowest prediction error among the evaluated baselines and substantially reduces the physics-simulator interactions required for policy training.",
+    "MT-RWM achieves the lowest prediction error among the evaluated baselines and substantially reduces the physics-simulator interactions required for policy training."
+  ],
+  [
+    "2606.04164",
+    "ADAPTOOD: Uncertainty-Aware Fine-Tuning for Out-of-Distribution ECG Time Series Models",
+    "We show that ADAPTOOD achieves up to 7% higher accuracy and 12.9% higher precision than existing methods in OOD tasks, maintaining strong performance as distribution shift severity increases.",
+    "ADAPTOOD achieves up to 7% higher accuracy and 12.9% higher precision than existing methods in OOD tasks, maintaining strong performance as distribution shift severity increases."
+  ],
+  [
+    "2612.12214",
+    "Hypercomplex Operational Latent Spaces",
+    "Results show that HOpLaS maintains higher class accuracy than the tested dense and rotation-based baselines under repeated image transformations and gives the strongest retrieval at longer horizons when a single relation operator is applied repeatedly.",
+    "HOpLaS maintains higher class accuracy than the tested dense and rotation-based baselines under repeated image transformations and gives the strongest retrieval at longer horizons when a single relation operator is applied repeatedly."
+  ],
+  [
+    "2612.16045",
+    "How to Train Your Recommender: Ensuring Long-term Fairness",
+    "Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.",
+    "The proposed method effectively reduces stereotypical biases while maintaining high recommendation quality."
+  ],
+  [
+    "2606.06333",
+    "Subspace-Aware Sparse Autoencoders for Effective Mechanistic Interpretability",
+    "We show that this assumption mismatches with the multi-dimensional structure of model features, provably inducing feature splitting through two distinct mechanisms.",
+    "This assumption mismatches with the multi-dimensional structure of model features, provably inducing feature splitting through two distinct mechanisms."
+  ],
+  [
+    "2606.04522",
+    "ANN Search: Recall What Matters",
+    "We show that using Recall@k to assess retrieval quality forces unnecessary computational overhead and investigate replacing it by 1/Ratio@k, the inverse approximation ratio.",
+    "Using Recall@k to assess retrieval quality forces unnecessary computational overhead and investigate replacing it by 1/Ratio@k, the inverse approximation ratio."
+  ],
+  [
+    "2606.02580",
+    "Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models",
+    "Our experiments show that staged reconstruction substantially improves reconstruction fidelity, highlighting the importance of task decomposition for executable inverse graphics with general-purpose VLMs.",
+    "Staged reconstruction substantially improves reconstruction fidelity, highlighting the importance of task decomposition for executable inverse graphics with general-purpose VLMs."
+  ],
+  [
+    "2606.11347",
+    "Annealed Entropic Allocation for Ranking and Selection",
+    "We show that the surrogate converges uniformly to the hard minimum, that the soft-min weights concentrate on the active challengers, and that, under fixed weights, the induced target allocation map is continuous on the simplex interior.",
+    "The surrogate converges uniformly to the hard minimum, that the soft-min weights concentrate on the active challengers, and that, under fixed weights, the induced target allocation map is continuous on the simplex interior."
+  ],
+  [
+    "2606.12112",
+    "PEBRE: An Open-Hardware Compute and Perception Add-On for the Pepper Robot",
+    "Our results show that the new hardware considerably improved Pepper's perception abilities and computational power.",
+    "The new hardware considerably improved Pepper's perception abilities and computational power."
+  ],
+  [
+    "2606.18218",
+    "Finite-Time Queue Peak Laws in Stochastic Networks: Logarithmic Scaling After Geometric Thresholds",
+    "We show that this slack reshapes the finite-time peak law for drift-minimizing scheduling policies such as MaxWeight.",
+    "This slack reshapes the finite-time peak law for drift-minimizing scheduling policies such as MaxWeight."
+  ],
+  [
+    "2612.14727",
+    "Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation",
+    "We show that exact clone invariance under complete information does not imply statistical clone robustness under finite-sample noise.",
+    "Exact clone invariance under complete information does not imply statistical clone robustness under finite-sample noise."
+  ],
+  [
+    "2606.01239",
+    "Functional Clustering of Survival Data via Smoothed Log-Hazard Trajectories: A Risk-Dynamics Perspective",
+    "Results show that the proposed log-hazard-based functional clustering framework provides an interpretable representation of relative temporal risk dynamics, with competitive internal cohesion and explicit robustness diagnostics when compared with cumulative-survival-based benchmarks.",
+    "The proposed log-hazard-based functional clustering framework provides an interpretable representation of relative temporal risk dynamics, with competitive internal cohesion and explicit robustness diagnostics when compared with cumulative-survival-based benchmarks."
+  ],
+  [
+    "2606.02745",
+    "SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos",
+    "We find that existing end-to-end approaches often struggle when successful execution requires precisely localizing small target regions.",
+    "Existing end-to-end approaches often struggle when successful execution requires precisely localizing small target regions."
+  ],
+  [
+    "2605.29564",
+    "VE2VF: Vision-Enabled to Vision-Free Distillation via Real-world Reinforcement Learning for Robust Contact-Rich Manipulation",
+    "We demonstrate that the resulting policies outperform baselines in both robustness and adaptability.",
+    "The resulting policies outperform baselines in both robustness and adaptability."
+  ],
+  [
+    "2605.27817",
+    "Turning Video Models into Generalist Robot Policies",
+    "Our results show that decoupled video planning plus faithful video-to-action translation is a viable alternative route towards zero-shot, cross-embodiment, and generalizable robot control.",
+    "Decoupled video planning plus faithful video-to-action translation is a viable alternative route towards zero-shot, cross-embodiment, and generalizable robot control."
+  ],
+  [
+    "2605.23854",
+    "Entrywise Error Bounds for Spectral Ranking with Semi-Random Adversaries",
+    "We find that the performance of the unweighted spectral method is heavily dependent on the spectral properties of the generated graph.",
+    "The performance of the unweighted spectral method is heavily dependent on the spectral properties of the generated graph."
+  ],
+  [
+    "2606.13233",
+    "ReSET: Accurate Latency-Critical NVFP4 Reasoning via Step-Aware Temperature Scaling",
+    "We show that quantization increases incorrect sampling at low-entropy symbolic tokens, while causing over-concentration on a small set of tokens in high-uncertainty reasoning steps.",
+    "Quantization increases incorrect sampling at low-entropy symbolic tokens, while causing over-concentration on a small set of tokens in high-uncertainty reasoning steps."
+  ],
+  [
+    "2606.11901",
+    "DuoBench: A Reproducible Benchmark for Bimanual Manipulation in Simulation and the Real World",
+    "Our results show that current policies remain challenged by bimanual manipulation, particularly in early interaction stages, parallel arm execution, and transfer between simulation and real-world settings.",
+    "Current policies remain challenged by bimanual manipulation, particularly in early interaction stages, parallel arm execution, and transfer between simulation and real-world settings."
+  ],
+  [
+    "2606.16022",
+    "$λ$-Reachability: Geometric-Horizon Safety Bellman Equations for Humanoid Safety",
+    "Experimental results demonstrate that $λ$-Reachability significantly improves both safe-set boundary classification and safety margin estimation compared to single-step temporal-difference baselines.",
+    "$λ$-Reachability significantly improves both safe-set boundary classification and safety margin estimation compared to single-step temporal-difference baselines."
+  ]
+]

@@ -1,68 +1,67 @@
 # PaperPulse
 
-PaperPulse is a research discovery and reading assistant for AI papers indexed from arXiv. It combines semantic and keyword search, date-filtered discovery, source excerpts, and paper comparison in a Streamlit app.
+Study a concept, trace its development through research papers and turn a published limitation into a question you can test. PaperPulse runs locally and links its notes to passages in research abstracts and PDFs.
 
-## Features
+![PaperPulse Study view with core concepts and weekly publication trends](docs/study.png)
 
-- **Hybrid retrieval** combines MiniLM sentence embeddings searched with FAISS and BM25 keyword rankings using reciprocal rank fusion. Search text is normalized for punctuation and common abbreviations such as LLM, RAG, NLP, and GNN.
-- **Recent-paper search** understands requests such as “very recent RAG papers,” “papers today,” and “papers from the last 30 days.” Results are filtered by publication date and ranked by topic match.
-- **Grounded answers** show the excerpts provided to the answer model, with links to the source papers. Weak local matches can use Semantic Scholar as a fallback.
-- **Paper comparison** lets users choose two to five papers and inspect method and evaluation passages from their abstracts. Comparisons can be exported as CSV.
-- **Research digest and topic pulse** provide a digest of recent indexed work and keyword-based topic counts.
-- **Automatic corpus refresh** checks arXiv daily while the app is running. The app also has a manual refresh action.
-- **PDF ingestion** supports local PDFs and creates token-aware chunks with page references.
+## Explore the workspace
 
-## How retrieval works
+- **Study** connects 15 guided lessons to foundational papers, recent work and self-tests. Select a citation to inspect the passage behind an explanation.
+- **Research** searches by topic or title. Open **Research potential** on a paper to explore a possible question, its value, an experiment and related work.
+- **Literature surveys** bring findings from several papers together. Check the source passages, save papers to a reading list or export a Markdown report.
 
-The app embeds a query with `sentence-transformers/all-MiniLM-L6-v2`, retrieves semantic candidates from a FAISS inner-product index, retrieves lexical candidates with BM25, and combines their rankings with reciprocal rank fusion. The answer model receives excerpts from the displayed sources. PaperPulse does not fine-tune the embedding model or answer model.
+The example library contained **50,963 distinct research records** and **102 PDF passages** on 17 December 2026. Its publication dates span 1950–2026 with gaps in coverage. Each installation builds its own library. The repository includes the trained decoder, evaluation data and import tools. Personal PDFs, credentials and generated indexes stay local.
 
-## Requirements
+## Quick start
 
-- Python 3.10 or later
-- A Groq API key for generated answers and digests
-- Internet access for arXiv refreshes, Semantic Scholar fallback, and first-time model download
-
-## Run locally
+The following commands use PowerShell and Python 3.13. The first run downloads public metadata and model weights.
 
 ```powershell
+git clone https://github.com/kailashh74/paperpulse.git
+cd paperpulse
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe foundations.py
+.\.venv\Scripts\python.exe -m uvicorn api:app --host 127.0.0.1 --port 8765
 ```
 
-Set `GROQ_API_KEY` in the shell or create a local `.env` file in the project directory. You can set `PAPERPULSE_MODEL` to a Groq model available to your account.
+Open [PaperPulse](http://127.0.0.1:8765) and try **Transformers & attention**. The historical import uses 77 arXiv identifiers and seven journal records from [OpenAlex](https://openalex.org/). The app checks for recent arXiv submissions on startup and once per day while running.
 
-Build the initial arXiv index and start the app:
+### Enable deeper explanations
+
+Install [Ollama](https://ollama.com/) and run `ollama pull qwen3:4b`. Keep Ollama running locally on port 11434. PaperPulse uses [structured responses](https://docs.ollama.com/capabilities/structured-outputs) from Qwen3 4B for expanded lessons, project suggestions and comparisons. Core lessons, search and the fine-tuned FLAN-T5 Small survey model work independently of Ollama.
+
+### Build your library
+
+Run these commands from the checkout with its virtual environment active.
+
+| Task | Command |
+| --- | --- |
+| Import a larger arXiv sample | `python catalog.py --target 50000` |
+| Fetch new papers now | `python live_ingest.py` |
+| Check once daily from an OS scheduler | `python live_ingest.py --daily` |
+| Index text-based PDFs placed in `docs/` | `python ingest.py` |
+
+Set `PAPERPULSE_DATA_DIR` before launch to use a separate index. Set `PAPERPULSE_AUTO_REFRESH=0` to disable refreshes in the running app. The optional Streamlit interface runs with `python -m streamlit run app.py` and uses `GROQ_API_KEY` for its hosted chat and digest features.
+
+## How the evidence works
+
+MiniLM and FAISS retrieve semantically similar papers. BM25 scores keyword matches across titles and abstracts. Reciprocal rank fusion combines both rankings. The workspace assigns citations from retrieved records and checks quoted wording against the indexed text. Verification establishes where a passage came from. Check interpretations against the full paper and look for later work before claiming a research gap.
+
+Weekly trends compare topic mentions per 1,000 indexed papers across consecutive seven-day windows. The figures describe the local sample.
+
+## Tests and reproducibility
 
 ```powershell
-python live_ingest.py
-python -m streamlit run app.py
+python -m unittest test_pipeline test_workspace
+python test_recent.py
+python baseline.py
 ```
 
-Initial indexing may take several minutes because arXiv results are fetched and embedded. To add local PDFs, place them under `docs/` and run:
+The [technical guide](docs/technical-guide.md) covers model training, benchmark results, limitations, browser tests, Docker and index management. The [training report](experiments/survey_training.json) records the selected checkpoint, validation losses and weight digest.
 
-```powershell
-python ingest.py
-```
+## Author
 
-## Evaluation and checks
-
-Run the retrieval benchmark with:
-
-```powershell
-python evaluation.py --save
-```
-
-The included benchmark has 20 queries and uses keyword-based relevance labels. `Hit@k` reports the share of queries with at least one keyword-matching result among the first *k* results. These measurements are a small retrieval check, not a human-rated assessment of answer quality.
-
-Run the recent-query regression check with `python test_recent.py`. Run the Streamlit smoke test with `python test_app.py` after building the local index. The app test mocks Groq generation.
-
-## Index files
-
-The active corpus is stored as a manifest and a matching immutable FAISS index and metadata file. These generated files, local credentials, and benchmark output are excluded from Git. A new checkout creates its own index by running `python live_ingest.py`.
-
-## Project author
-
-Kailash S  
-B.Tech Artificial Intelligence & Data Science (Medical Engineering)  
+**Kailash S**<br>
+B.Tech Artificial Intelligence & Data Science (Medical Engineering)<br>
 Amrita Vishwa Vidyapeetham

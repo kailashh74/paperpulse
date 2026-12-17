@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!requirements.txt
+!*.py
+!benchmark/
+!benchmark/*.json
+!experiments/
+!experiments/reliability.json
+!experiments/survey_decoder.safetensors
+!web/
+!web/**
